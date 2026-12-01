@@ -1,0 +1,148 @@
+name: Android user smoke test
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/android-user-test.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: ImplantMaster-v2.3.0-debug
+          path: apk
+          run-id: 46649191914
+          github-token: ${{ github.token }}
+      - name: Verify APK and prepare script
+        run: |
+          cd apk
+          sha256sum -c ImplantMaster-v2.3.0-debug.apk.sha256 || (cd .. && sha256sum -c apk/ImplantMaster-v2.3.0-debug.apk.sha256) || python3 -c "import hashlib,pathlib; p=pathlib.Path('ImplantMaster-v2.3.0-debug.apk'); assert hashlib.sha256(p.read_bytes()).hexdigest()==pathlib.Path(str(p)+'.sha256').read_text().split()[0]"
+          cd ..
+          python3 -m pip install --user websocket-client
+          cat > user_test.py <<'PY'
+          import subprocess as sp, time, re, json, pathlib, urllib.request, xml.etree.ElementTree as ET
+          import websocket
+          out=pathlib.Path("qa-output");out.mkdir(exist_ok=True)
+          pkg="com.implantsprint.learn"
+          def adb(*args): return sp.check_output(["adb",*args],stderr=sp.STDOUT).decode(errors="replace")
+          def snap(name):
+              (out/(name+".png")).write_bytes(sp.check_output(["adb","exec-out","screencap","-p"]))
+          def wait(fn, seconds=45):
+              end=time.monotonic()+seconds
+              while time.monotonic()<end:
+                  try:
+                      val=fn()
+                      if val:return val
+                  except Exception: pass
+                  time.sleep(1)
+              raise AssertionError("Timed out: "+str(fn))
+          def xml():
+              adb("shell","uiautomator","dump","/sdcard/qa.xml")
+              return ET.fromstring(adb("shell","cat","/sdcard/qa.xml"))
+          def click_native(label):
+              def find():
+                  for n in xml().iter("node"):
+                      if n.get("text")==label or n.get("content-desc")==label:
+                          return list(map(int,re.findall(r"\d+",n.get("bounds",""))))
+              x,y,X,Y=wait(find,20)
+              adb("shell","input","tap",str((x+X)//2),str((y+Y)//2))
+          def visible(s):
+              return any(s in n.get("text","") for n in xml().iter("node"))
+          passed=[]
+          def check(name, cond=True):
+              assert cond,name
+              passed.append(name); print("PASS:",name,flush=True)
+          try:
+              print(adb("install","-r","apk/ImplantMaster-v2.3.0-debug.apk"))
+              check("APK installed",pkg in adb("shell","pm","list","packages",pkg))
+              adb("shell","am","start","-W","-n",pkg+"/.MainActivity")
+              def targets():
+                  pid=adb("shell","pidof",pkg).strip().split()[0]
+                  adb("forward","tcp:9222","localabstract:webview_devtools_remote_"+pid)
+                  ts=json.load(urllib.request.urlopen("http://127.0.0.1:9222/json",timeout=3))
+                  return next((t for t in ts if "appassets.androidplatform.net" in t.get("url","")),None)
+              t=wait(targets,90)
+              ws=websocket.create_connection(t["webSocketDebuggerUrl"],suppress_origin=True,timeout=10)
+              serial=0
+              def ev(expr):
+                  global serial
+                  serial+=1; ws.send(json.dumps({"id":serial,"method":"Runtime.evaluate","params":{"expression":expr,"returnByValue":True,"awaitPromise":True}}))
+                  while True:
+                      r=json.loads(ws.recv())
+                      if r.get("id")==serial:
+                          result=r["result"]
+                          assert "exceptionDetails" not in result,result
+                          return result["result"].get("value")
+              wait(lambda:ev("typeof data !== 'undefined' && data.length===70"))
+              check("Home: 70 lessons");snap("01-home")
+              theme=ev("document.documentElement.dataset.theme")
+              ev("document.querySelector('#themeSwitch').click()")
+              check("Appearance toggle",ev("document.documentElement.dataset.theme")!=theme)
+              snap("02-theme")
+              ev("document.querySelector('#search').value='sinus';document.querySelector('#search').dispatchEvent(new Event('input'));")
+              check("Search filters lessons",0<ev("document.querySelectorAll('.lesson').length")<70)
+              ev("document.querySelector('#search').value='';document.querySelector('#search').dispatchEvent(new Event('input'));document.querySelector('#resume').click()")
+              check("Open lesson",ev("!document.querySelector('#detail').classList.contains('hide') && document.querySelector('#title').textContent.length>0"))
+              ev("document.querySelector('#saveReview').click();document.querySelector('#mark').click();document.querySelector('#lessonNotes').value='QA local note';document.querySelector('#lessonNotes').dispatchEvent(new Event('input'))")
+              check("Complete and save",ev("document.querySelector('#mark').textContent.includes('Completed') && document.querySelector('#saveReview').textContent.includes('Saved')"))
+              ev("document.querySelector('#back').click();document.querySelector('#filter').value='saved';document.querySelector('#filter').dispatchEvent(new Event('change'))")
+              check("Saved review filter",ev("document.querySelectorAll('.lesson').length===1"))
+              ev("document.querySelector('.lesson button').click()")
+              check("Notes persist across navigation",ev("document.querySelector('#lessonNotes').value==='QA local note'"))
+              ev("document.querySelector('#back').click();document.querySelector('#filter').value='all';document.querySelector('#filter').dispatchEvent(new Event('change'));document.querySelector('#openCases').click()")
+              check("Practice cases open",ev("!document.querySelector('#cases').classList.contains('hide') && document.querySelectorAll('.case-options button').length>0"))
+              ev("document.querySelector('.case-options button').click()")
+              check("Case feedback",ev("!!document.querySelector('.case-options button.correct,.case-options button.incorrect')"))
+              snap("03-case")
+              ev("document.querySelector('#casesBack').click();show(65)")
+              check("Offline lab opens",ev("document.querySelector('#onlineArea').textContent.includes('Play offline simulation')"))
+              snap("04-offline-lab")
+              ev("document.querySelector('#onlineArea button').click()")
+              wait(lambda:"NativePlayerActivity" in adb("shell","dumpsys","activity","activities"))
+              check("Native player opens")
+              time.sleep(5)
+              click_native("Dual")
+              wait(lambda:visible("CC: dual | AR 5 / EN 5"),30)
+              check("Dual subtitle tracks loaded");snap("05-native-dual")
+              assert not visible("Playback error"),"Native playback error"
+              check("No visible playback error")
+              adb("shell","input","keyevent","4");time.sleep(2)
+              check("Returns to course",ev("document.querySelector('#title').textContent.length>0"))
+              snap("06-return")
+          finally:
+              (out/"passed.json").write_text(json.dumps(passed,indent=2))
+              (out/"logcat.txt").write_text(adb("logcat","-d","-t","1200"))
+          PY
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v4
+        with:
+          packages: 'platform-tools'
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Install and use the existing APK on Android 15
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: true
+          script: python3 user_test.py
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: Android-user-test-evidence
+          path: qa-output/
+          if-no-files-found: warn
