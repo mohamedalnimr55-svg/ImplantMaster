@@ -35,11 +35,32 @@ jobs:
           test -x "$ANDROID_HOME/build-tools/35.0.0/aapt2"
       - name: Build debug APK
         run: gradle --no-daemon --stacktrace :app:assembleDebug
+      - name: Verify packaged launcher and unchanged course inventory
+        run: |
+          APK=app/build/outputs/apk/debug/app-debug.apk
+          AAPT="$ANDROID_HOME/build-tools/35.0.0/aapt2"
+          "$AAPT" dump xmltree "$APK" --file AndroidManifest.xml > /tmp/implant-manifest.txt
+          "$AAPT" dump resources "$APK" > /tmp/implant-resources.txt
+          grep -q 'android:icon' /tmp/implant-manifest.txt
+          grep -q 'android:roundIcon' /tmp/implant-manifest.txt
+          grep -q 'mipmap/ic_launcher' /tmp/implant-resources.txt
+          grep -q 'drawable/implant_launcher_foreground' /tmp/implant-resources.txt
+          grep -q 'drawable/implant_launcher_monochrome' /tmp/implant-resources.txt
+          python3 - <<'PY'
+          import json, zipfile, xml.etree.ElementTree as ET
+          with zipfile.ZipFile("app/build/outputs/apk/debug/app-debug.apk") as z:
+              catalog = json.loads(z.read("assets/catalog.json"))
+              assert len(catalog) == 70
+              assert len({str(x["id"]) for x in catalog}) == 70
+              ET.fromstring(z.read("assets/implant-mark.svg"))
+              assert "assets/index.html" in z.namelist()
+          print("PASS: packaged adaptive icon, 70 unique lessons, original brand asset")
+          PY
       - name: Prepare APK
         run: |
           mkdir -p output
           cp app/build/outputs/apk/debug/app-debug.apk output/ImplantMaster-v2.3.0-debug.apk
-          sha256sum output/ImplantMaster-v2.3.0-debug.apk > output/ImplantMaster-v2.3.0-debug.apk.sha256
+          (cd output && sha256sum ImplantMaster-v2.3.0-debug.apk > ImplantMaster-v2.3.0-debug.apk.sha256)
       - name: Upload APK
         uses: actions/upload-artifact@v6
         with:

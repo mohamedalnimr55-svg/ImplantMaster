@@ -9,7 +9,7 @@ on:
       run_id:
         description: 'Successful build run ID'
         required: true
-        default: '46658401696'
+        default: '46659285832'
 permissions:
   contents: read
   actions: read
@@ -87,10 +87,13 @@ jobs:
                           return result["result"].get("value")
               wait(lambda:ev("typeof data !== 'undefined' && data.length===70"))
               check("Home: 70 lessons");snap("01-home")
+              check("Brand icon loaded",ev("(async()=>{const i=document.querySelector('img.brand-mark');if(!i)return false;await i.decode();return i.naturalWidth>0})()"))
+              check("Home fits mobile viewport",ev("document.documentElement.scrollWidth<=window.innerWidth+2"))
               check("Four-tab navigation",ev("document.querySelectorAll('.tabbar button').length===4 && !document.querySelector('#view-today').classList.contains('hide')"))
               ev("document.querySelector('[data-tab=notes]').click()")
               check("70 quick revision cards",ev("document.querySelectorAll('.keep-card').length===70"))
               snap("01b-notes")
+              check("Notes fit mobile viewport",ev("document.documentElement.scrollWidth<=window.innerWidth+2"))
               ev("document.querySelector('.keep-card .keep-actions button:last-child').click()")
               check("Pin card",ev("document.querySelector('.keep-card .keep-actions button:last-child').getAttribute('aria-pressed')==='true'"))
               ev("document.querySelector('.notes-tools button').click()")
@@ -105,6 +108,7 @@ jobs:
               ev("document.querySelector('#themeSwitch').click()")
               check("Appearance toggle",ev("document.documentElement.dataset.theme")!=theme)
               snap("02-theme")
+              check("Theme view fits mobile viewport",ev("document.documentElement.scrollWidth<=window.innerWidth+2"))
               ev("document.querySelector('#search').value='sinus';document.querySelector('#search').dispatchEvent(new Event('input'));")
               check("Search filters lessons",0<ev("document.querySelectorAll('.lesson').length")<70)
               ev("document.querySelector('#search').value='';document.querySelector('#search').dispatchEvent(new Event('input'));document.querySelector('[data-tab=today]').click();document.querySelector('#resume').click()")
