@@ -1,14 +1,21 @@
 name: Android user smoke test
 on:
-  push:
+  workflow_run:
+    workflows: ['Build Implant Master APK']
+    types: [completed]
     branches: [main]
-    paths: ['.github/workflows/android-user-test.yml']
   workflow_dispatch:
+    inputs:
+      run_id:
+        description: 'Successful build run ID'
+        required: true
+        default: '46658401696'
 permissions:
   contents: read
   actions: read
 jobs:
   test:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -16,7 +23,7 @@ jobs:
         with:
           name: ImplantMaster-v2.3.0-debug
           path: apk
-          run-id: 46649191914
+          run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
           github-token: ${{ github.token }}
       - name: Verify APK and prepare script
         run: |
@@ -80,21 +87,37 @@ jobs:
                           return result["result"].get("value")
               wait(lambda:ev("typeof data !== 'undefined' && data.length===70"))
               check("Home: 70 lessons");snap("01-home")
+              check("Four-tab navigation",ev("document.querySelectorAll('.tabbar button').length===4 && !document.querySelector('#view-today').classList.contains('hide')"))
+              ev("document.querySelector('[data-tab=notes]').click()")
+              check("70 quick revision cards",ev("document.querySelectorAll('.keep-card').length===70"))
+              snap("01b-notes")
+              ev("document.querySelector('.keep-card .keep-actions button:last-child').click()")
+              check("Pin card",ev("document.querySelector('.keep-card .keep-actions button:last-child').getAttribute('aria-pressed')==='true'"))
+              ev("document.querySelector('.notes-tools button').click()")
+              check("Pinned-only filter",ev("document.querySelectorAll('.keep-card').length===1"))
+              ev("document.querySelector('.keep-card textarea').value='Personal revision QA';document.querySelector('.keep-card details:has(textarea) button').click()")
+              check("Editable note saved",ev("document.querySelector('.keep-card .personal').textContent==='Personal revision QA'"))
+              ev("document.querySelector('.keep-card .keep-actions button:last-child').click();document.querySelector('.notes-tools button').click()")
+              ev("document.querySelector('.notes-tools input').value='sinus';document.querySelector('.notes-tools input').dispatchEvent(new Event('input'))")
+              check("Clinical note search",0<ev("document.querySelectorAll('.keep-card').length")<70)
+              ev("document.querySelector('[data-tab=library]').click()")
               theme=ev("document.documentElement.dataset.theme")
               ev("document.querySelector('#themeSwitch').click()")
               check("Appearance toggle",ev("document.documentElement.dataset.theme")!=theme)
               snap("02-theme")
               ev("document.querySelector('#search').value='sinus';document.querySelector('#search').dispatchEvent(new Event('input'));")
               check("Search filters lessons",0<ev("document.querySelectorAll('.lesson').length")<70)
-              ev("document.querySelector('#search').value='';document.querySelector('#search').dispatchEvent(new Event('input'));document.querySelector('#resume').click()")
+              ev("document.querySelector('#search').value='';document.querySelector('#search').dispatchEvent(new Event('input'));document.querySelector('[data-tab=today]').click();document.querySelector('#resume').click()")
               check("Open lesson",ev("!document.querySelector('#detail').classList.contains('hide') && document.querySelector('#title').textContent.length>0"))
-              ev("document.querySelector('#saveReview').click();document.querySelector('#mark').click();document.querySelector('#lessonNotes').value='QA local note';document.querySelector('#lessonNotes').dispatchEvent(new Event('input'))")
+              ev("document.querySelector('[data-lesson-tab=review]').click()")
+              check("Quick notes lesson tab",ev("document.querySelector('.notes-card').getBoundingClientRect().height>0"))
+              ev("document.querySelector('#saveReview').click();document.querySelector('#mark').click();document.querySelector('[data-lesson-tab=practice]').click();document.querySelector('#lessonNotes').value='QA local note';document.querySelector('#lessonNotes').dispatchEvent(new Event('input'))")
               check("Complete and save",ev("document.querySelector('#mark').textContent.includes('Completed') && document.querySelector('#saveReview').textContent.includes('Saved')"))
-              ev("document.querySelector('#back').click();document.querySelector('#filter').value='saved';document.querySelector('#filter').dispatchEvent(new Event('change'))")
+              ev("document.querySelector('#back').click();document.querySelector('[data-tab=library]').click();document.querySelector('#filter').value='saved';document.querySelector('#filter').dispatchEvent(new Event('change'))")
               check("Saved review filter",ev("document.querySelectorAll('.lesson').length===1"))
               ev("document.querySelector('.lesson button').click()")
               check("Notes persist across navigation",ev("document.querySelector('#lessonNotes').value==='QA local note'"))
-              ev("document.querySelector('#back').click();document.querySelector('#filter').value='all';document.querySelector('#filter').dispatchEvent(new Event('change'));document.querySelector('#openCases').click()")
+              ev("document.querySelector('#back').click();document.querySelector('#filter').value='all';document.querySelector('#filter').dispatchEvent(new Event('change'));document.querySelector('[data-tab=practice]').click();document.querySelector('#openCases').click()")
               check("Practice cases open",ev("!document.querySelector('#cases').classList.contains('hide') && document.querySelectorAll('.case-options button').length>0"))
               ev("document.querySelector('.case-options button').click()")
               check("Case feedback",ev("!!document.querySelector('.case-options button.correct,.case-options button.incorrect')"))
@@ -106,6 +129,8 @@ jobs:
               wait(lambda:"NativePlayerActivity" in adb("shell","dumpsys","activity","activities"))
               check("Native player opens")
               time.sleep(5)
+              snap("05a-native-before-dual")
+              (out/"native-ui.xml").write_text(ET.tostring(xml(),encoding="unicode"))
               click_native("Dual")
               wait(lambda:visible("CC: dual | AR 5 / EN 5"),30)
               check("Dual subtitle tracks loaded");snap("05-native-dual")
