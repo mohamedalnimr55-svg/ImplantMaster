@@ -1,0 +1,33 @@
+1
+00:00:00,000 --> 00:00:11,845
+In this fictional healed lower molar site, define the
+proposed crown first. Check the restorative space,
+opposing teeth and alternatives before selecting the
+implant.
+
+2
+00:00:11,945 --> 00:00:24,012
+Review medical history, periodontal stability, hygiene
+and smoking. A straightforward looking gap does not
+automatically make the patient suitable for implant
+treatment.
+
+3
+00:00:24,112 --> 00:00:35,877
+Identify the bone envelope, mandibular canal and
+lingual contour. Evaluate the actual scan in multiple
+planes; this schematic is not a patient scan.
+
+4
+00:00:35,977 --> 00:00:48,986
+Compare the planned crown axis with the available bone
+and anatomy. If the intended position conflicts with
+anatomy, revise the treatment plan rather than
+accepting an unsafe trajectory.
+
+5
+00:00:49,086 --> 00:01:03,356
+Select candidate dimensions from the actual
+manufacturer library. Account for imaging uncertainty
+and safety margins. Export the plan and alternatives
+for supervisor review before surgery.

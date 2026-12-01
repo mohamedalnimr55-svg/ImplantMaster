@@ -1,0 +1,663 @@
+[
+  {
+    "id": 1,
+    "title": "Implant selection",
+    "provider": "Dental Campus",
+    "source_url": "https://www.dental-campus.com/lesson/13-implant-placement/27-implant-surgery-part-ii?preview=preview",
+    "source_identity": {
+      "source_url": "https://www.dental-campus.com/lesson/13-implant-placement/27-implant-surgery-part-ii?preview=preview"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 2,
+    "title": "Treatment Planning: Begin with the End in Mind",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 2,
+      "position": 2,
+      "title": "Treatment Planning: Begin with the End in Mind"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 3,
+    "title": "Systemic Risk Assessment (Part 1)",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 2,
+      "position": 7,
+      "title": "Systemic Risk Assessment (Part 1)"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 64,
+    "title": "Systemic Risk Assessment (Part 2)",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 2,
+      "position": 8,
+      "title": "Systemic Risk Assessment (Part 2)"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 4,
+    "title": "Single implant planning",
+    "provider": "Blue Sky Bio",
+    "source_url": "https://www.blueskybio.digital/post/single-implant-automatic-planning-video",
+    "source_identity": {
+      "source_url": "https://www.blueskybio.digital/post/single-implant-automatic-planning-video"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 5,
+    "title": "Implant Surgery Basics: Instrumentarium (Dental Surgeon)",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 3,
+      "position": 14,
+      "title": "Implant Surgery Basics: Instrumentarium (Dental Surgeon)"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 34,
+    "title": "i-System surgical protocol",
+    "provider": "i-system & i-linq Dental Implant System",
+    "source_url": "https://www.youtube.com/watch?v=aIXUni1uPrk",
+    "source_identity": {
+      "video_id": "aIXUni1uPrk"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 6,
+    "title": "iEXCEL drilling protocols",
+    "provider": "Straumann",
+    "source_url": "https://www.straumann.com/en/discover/youtooth/article/implantology/2025/video-compilation-straumann-iexcel-drilling-protocols.html",
+    "source_identity": {
+      "source_url": "https://www.straumann.com/en/discover/youtooth/article/implantology/2025/video-compilation-straumann-iexcel-drilling-protocols.html"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 7,
+    "title": "Step-by-Step Implant Surgery: Straightforward",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 3,
+      "position": 18,
+      "title": "Step-by-Step Implant Surgery: Straightforward"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 8,
+    "title": "This is the process of dental implants",
+    "provider": "Dr. Abdom Fora",
+    "source_url": "https://www.youtube.com/watch?v=52Aylrm_eQI",
+    "source_identity": {
+      "video_id": "52Aylrm_eQI"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 44,
+    "title": "Mandibular Molar Implant Surgery — Healed Grafted Site",
+    "provider": "Implant Ninja · Published lesson transcript",
+    "source_url": "https://school.implantninja.com/courses/1969738/lectures/44595147",
+    "source_identity": {
+      "source_url": "https://school.implantninja.com/courses/1969738/lectures/44595147"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 10,
+    "title": "Post Surgical Healing",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 3,
+      "position": 11,
+      "title": "Post Surgical Healing"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 11,
+    "title": "Post Surgical Complications",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 3,
+      "position": 12,
+      "title": "Post Surgical Complications"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 35,
+    "title": "Implications of implant stability",
+    "provider": "ITI",
+    "source_url": "https://academylive.iti.org/webinar/implications-of-implant-stability-how-to-optimize-our-clinical-decisions/",
+    "source_identity": {
+      "source_url": "https://academylive.iti.org/webinar/implications-of-implant-stability-how-to-optimize-our-clinical-decisions/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 9,
+    "title": "Two-Stage Implant Placement and Uncovering",
+    "provider": "Bicon · Clinical case",
+    "source_url": "https://www.bicon.com/videos/two-stage-placement-uncovering-and-restoration-of-a-mandibular-posterior-4-5-x-6-0mm-bicon-short-implant/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/two-stage-placement-uncovering-and-restoration-of-a-mandibular-posterior-4-5-x-6-0mm-bicon-short-implant/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 48,
+    "title": "Second stage demonstration",
+    "provider": "OsteoCare · Professor Amr Zahran",
+    "source_url": "https://osteocare.uk.com/clinical-videos/",
+    "source_identity": {
+      "media_url": "https://osteocare.uk.com/wp-content/uploads/2018/11/secstage_1.mp4"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "no_exported_speech"
+  },
+  {
+    "id": 50,
+    "title": "Implant Insertion Technique — Model Demonstration",
+    "provider": "Implant Ninja · Published lesson transcript",
+    "source_url": "https://school.implantninja.com/courses/the-101-course/lectures/33529170",
+    "source_identity": {
+      "source_url": "https://school.implantninja.com/courses/the-101-course/lectures/33529170"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 60,
+    "title": "Posterior short implant: surgery to definitive crown",
+    "provider": "Bicon · Published clinical case narration",
+    "source_url": "https://www.bicon.com/videos/placement-and-restoration-of-a-bicon-short-implant/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/placement-and-restoration-of-a-bicon-short-implant/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 12,
+    "title": "Implant Level or Abutment Level Restoration?",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 4,
+      "position": 5,
+      "title": "Implant Level or Abutment Level Restoration?"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 36,
+    "title": "Abutment Selection for Fixed Dental Prostheses",
+    "provider": "ITI",
+    "source_url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/abutment-selection-for-fixed-dental-prostheses/226",
+    "source_identity": {
+      "source_url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/abutment-selection-for-fixed-dental-prostheses/226"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "English listed by ITI; Arabic not listed"
+  },
+  {
+    "id": 13,
+    "title": "Screw-retained or Cemented Reconstructions",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 4,
+      "position": 4,
+      "title": "Screw-retained or Cemented Reconstructions"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 14,
+    "title": "How to Place a Scan Body Implant for a Screw-Retained Crown",
+    "provider": "Glidewell",
+    "source_url": "https://www.youtube.com/watch?v=y6_0DmgUO1w",
+    "source_identity": {
+      "video_id": "y6_0DmgUO1w"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 15,
+    "title": "Basic Protocol of Capturing Scan Bodies",
+    "provider": "Medit",
+    "source_url": "https://support.medit.com/hc/en-us/articles/24740109720601-Implant",
+    "source_identity": {
+      "video_id": "5U2AF5_WGG4"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 16,
+    "title": "Impression Taking on a Single Implant",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 4,
+      "position": 12,
+      "title": "Impression Taking on a Single Implant"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 17,
+    "title": "Tissue Conditioning with Temporary Restorations (A Clinical Case)",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 4,
+      "position": 14,
+      "title": "Tissue Conditioning with Temporary Restorations (A Clinical Case)"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 18,
+    "title": "Cementation Techniques",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 4,
+      "position": 11,
+      "title": "Cementation Techniques"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 37,
+    "title": "Protocol for Fixed Implant Supported Prostheses Delivery",
+    "provider": "ITI",
+    "source_url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/protocol-for-fixed-implant-supported-prostheses-delivery/233",
+    "source_identity": {
+      "source_url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/protocol-for-fixed-implant-supported-prostheses-delivery/233"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "English listed by ITI; Arabic not listed"
+  },
+  {
+    "id": 51,
+    "title": "Comprehensive Restorative Video",
+    "provider": "Bicon · Restorative techniques",
+    "source_url": "https://www.bicon.com/videos/comprehensive-restorative-video/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/comprehensive-restorative-video/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 55,
+    "title": "Single Tooth Implant Restoration — Four Restorative Visits",
+    "provider": "University of Toronto · Faculty of Dentistry",
+    "source_url": "https://dpes.dentistry.utoronto.ca/dpes-old/node/760.html",
+    "source_identity": {
+      "source_url": "https://dpes.dentistry.utoronto.ca/dpes-old/node/760.html"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "No downloadable synchronized captions were obtained. The written guide is not a transcript."
+  },
+  {
+    "id": 61,
+    "title": "Implant-level impression and bite registration",
+    "provider": "Bicon · Published clinical case narration",
+    "source_url": "https://www.bicon.com/videos/implant-level-impression-and-bite-registration/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/implant-level-impression-and-bite-registration/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 19,
+    "title": "Computer-Assisted Implant Surgery",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 3,
+      "position": 20,
+      "title": "Computer-Assisted Implant Surgery"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 43,
+    "title": "Straumann iGuide drilling protocols",
+    "provider": "Straumann",
+    "source_url": "https://www.straumann.com/en/discover/youtooth/article/implantology/2026/video-compilation-straumann-iguide-drilling-protocols.html",
+    "source_identity": {
+      "source_url": "https://www.straumann.com/en/discover/youtooth/article/implantology/2026/video-compilation-straumann-iguide-drilling-protocols.html"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 46,
+    "title": "Digitally Guided Implant Placement",
+    "provider": "Glidewell",
+    "source_url": "https://www.youtube.com/watch?v=T3VXpEoOrmI",
+    "source_identity": {
+      "video_id": "T3VXpEoOrmI"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "provider_ar_listed"
+  },
+  {
+    "id": 20,
+    "title": "Immediate Implant – Immediate Temporary",
+    "provider": "ITI",
+    "source_url": "https://academy.iti.org/academy/clinical-applications/clinical-case-video/-/case/immediate-implant-immediate-temporary-guided-surgery-in-the-aesthetic-zone/87801",
+    "source_identity": {
+      "source_url": "https://academy.iti.org/academy/clinical-applications/clinical-case-video/-/case/immediate-implant-immediate-temporary-guided-surgery-in-the-aesthetic-zone/87801"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 52,
+    "title": "Immediate Placement of a Maxillary Lateral Incisor",
+    "provider": "Bicon · Clinical case",
+    "source_url": "https://www.bicon.com/videos/immediate-placement-of-a-maxillary-lateral-incisor/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/immediate-placement-of-a-maxillary-lateral-incisor/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 62,
+    "title": "Guided two-stage short implant placement",
+    "provider": "Bicon · Published clinical case narration",
+    "source_url": "https://www.bicon.com/videos/guided-surgery-placement-of-a-5-0-x-8-0mm-implant/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/guided-surgery-placement-of-a-5-0-x-8-0mm-implant/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 63,
+    "title": "Anterior immediate implant: extraction to restoration",
+    "provider": "Bicon · Published clinical case narration",
+    "source_url": "https://www.bicon.com/videos/placement-and-restoration-of-a-bicon-max-2-5-implant/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/placement-and-restoration-of-a-bicon-max-2-5-implant/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 38,
+    "title": "Bone graft handling and ridge preservation",
+    "provider": "Geistlich",
+    "source_url": "https://www.youtube.com/watch?v=WFyd251bAvs",
+    "source_identity": {
+      "video_id": "WFyd251bAvs"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 39,
+    "title": "Bio-Gide handling / membrane stability",
+    "provider": "Geistlich",
+    "source_url": "https://www.youtube.com/watch?v=BT0WSK-plrM",
+    "source_identity": {
+      "video_id": "BT0WSK-plrM"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 21,
+    "title": "Socket Preservation after a Lower Molar Extraction",
+    "provider": "gIDE",
+    "source_url": "https://courses.gidedental.com/courses/vc-1000-guided-bone-regeneration/lessons/clinical-video-socket-preservation-after-a-lower-molar-extraction-using-an-allograft-and-a-d-ptfe-membrane-dr-sascha-a-jovanovic/",
+    "source_identity": {
+      "source_url": "https://courses.gidedental.com/courses/vc-1000-guided-bone-regeneration/lessons/clinical-video-socket-preservation-after-a-lower-molar-extraction-using-an-allograft-and-a-d-ptfe-membrane-dr-sascha-a-jovanovic/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 40,
+    "title": "Extraction and socket grafting",
+    "provider": "Perio Implant Advisory",
+    "source_url": "https://www.perioimplantadvisory.com/clinical-tips/surgical-techniques/article/14036672/extraction-and-socket-grafting-in-preparation-for-implant-placement",
+    "source_identity": {
+      "source_url": "https://www.perioimplantadvisory.com/clinical-tips/surgical-techniques/article/14036672/extraction-and-socket-grafting-in-preparation-for-implant-placement"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 22,
+    "title": "Step-by-Step Implant Surgery: GBR",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 3,
+      "position": 19,
+      "title": "Step-by-Step Implant Surgery: GBR"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 23,
+    "title": "Clinical Case Study: Horizontal Bone Augmentation",
+    "provider": "Dentsply Sirona",
+    "source_url": "https://regenerative.dentsplysirona.com/videos",
+    "source_identity": {
+      "source_url": "https://regenerative.dentsplysirona.com/videos"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 24,
+    "title": "Vertical and Horizontal GBR in the Anterior Maxilla",
+    "provider": "gIDE",
+    "source_url": "https://courses.gidedental.com/video/vertical-and-horizontal-gbr-in-the-anterior-maxilla-using-an-auto-xenograft-mixture-pdgf-growth-factor-and-d-ptfe-membrane/",
+    "source_identity": {
+      "source_url": "https://courses.gidedental.com/video/vertical-and-horizontal-gbr-in-the-anterior-maxilla-using-an-auto-xenograft-mixture-pdgf-growth-factor-and-d-ptfe-membrane/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 25,
+    "title": "Transalveolar Sinus Elevation",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 3,
+      "position": 7,
+      "title": "Transalveolar Sinus Elevation"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 26,
+    "title": "Implant Placement with Simultaneous Sinus Floor Elevation",
+    "provider": "ITI",
+    "source_url": "https://academy.iti.org/academy/clinical-applications/clinical-case-video/-/case/implant-placement-with-simultaneous-sinus-floor-elevation-lateral-window-technique-/3303",
+    "source_identity": {
+      "source_url": "https://academy.iti.org/academy/clinical-applications/clinical-case-video/-/case/implant-placement-with-simultaneous-sinus-floor-elevation-lateral-window-technique-/3303"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 27,
+    "title": "Modified Free Connective Tissue Graft",
+    "provider": "gIDE",
+    "source_url": "https://courses.gidedental.com/video/modified-free-connective-tissue-graft/",
+    "source_identity": {
+      "source_url": "https://courses.gidedental.com/video/modified-free-connective-tissue-graft/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 53,
+    "title": "Comprehensive Bicon Sinus Lift Techniques",
+    "provider": "Bicon · Clinical cases & teaching",
+    "source_url": "https://www.bicon.com/videos/comprehensive-bicon-sinus-lift-techniques/",
+    "source_identity": {
+      "source_url": "https://www.bicon.com/videos/comprehensive-bicon-sinus-lift-techniques/"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 28,
+    "title": "Restoring Edentulous Patients: Mandibular Overdenture",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 4,
+      "position": 7,
+      "title": "Restoring Edentulous Patients: Mandibular Overdenture"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 41,
+    "title": "Full-Arch Open-Tray Impression",
+    "provider": "Glidewell · Taylor Manalili, DDS",
+    "source_url": "https://www.youtube.com/watch?v=iJrNQI0E49c",
+    "source_identity": {
+      "video_id": "iJrNQI0E49c"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "provider_ar_listed"
+  },
+  {
+    "id": 29,
+    "title": "Immediate Full-Arch Reconstruction",
+    "provider": "ITI",
+    "source_url": "https://academy.iti.org/academy/clinical-applications/clinical-case-video/-/case/immediate-full-arch-reconstruction-utilising-a-comprehensive-guided-surgical-and-restorative-protocol/91005",
+    "source_identity": {
+      "source_url": "https://academy.iti.org/academy/clinical-applications/clinical-case-video/-/case/immediate-full-arch-reconstruction-utilising-a-comprehensive-guided-surgical-and-restorative-protocol/91005"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 42,
+    "title": "HOW TO Place an Implant Prosthesis Using a Surgical Guide",
+    "provider": "Glidewell",
+    "source_url": "https://www.youtube.com/watch?v=574M8th6CC4",
+    "source_identity": {
+      "video_id": "574M8th6CC4"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 30,
+    "title": "Full Arch Implant Scanning: Tips for Precision and Efficiency",
+    "provider": "Medit",
+    "source_url": "https://support.medit.com/hc/en-us/articles/24740109720601-Implant",
+    "source_identity": {
+      "video_id": "eyVtj9IRzJU"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 31,
+    "title": "Ceramic Complications in Implant Supported Reconstructions",
+    "provider": "HKU",
+    "source_url": "https://www.coursera.org/learn/implant-dentistry",
+    "source_identity": {
+      "module": 4,
+      "position": 15,
+      "title": "Ceramic Complications in Implant Supported Reconstructions"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "The official course FAQ states English and Simplified Chinese subtitles are provided for every video lecture. Arabic availability, downloadable SRT and current playback are unverified; enrollment or payment may be required."
+  },
+  {
+    "id": 32,
+    "title": "Treatment of Peri-implantitis – Modified Reconstructive Approach",
+    "provider": "ITI",
+    "source_url": "https://academy.iti.org/academy/theory-and-principles/congress-lecture/-/lecture/ws2024-clinical-procedure-treatment-of-peri-implantitis-modified-reconstructive-approach/22602",
+    "source_identity": {
+      "source_url": "https://academy.iti.org/academy/theory-and-principles/congress-lecture/-/lecture/ws2024-clinical-procedure-treatment-of-peri-implantitis-modified-reconstructive-approach/22602"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "unverified"
+  },
+  {
+    "id": 49,
+    "title": "Overdenture demonstration",
+    "provider": "OsteoCare · Professor Amr Zahran",
+    "source_url": "https://osteocare.uk.com/clinical-videos/",
+    "source_identity": {
+      "media_url": "https://osteocare.uk.com/wp-content/uploads/2018/11/overdenture_1.mp4"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "no_exported_speech"
+  },
+  {
+    "id": 54,
+    "title": "AssistLogiQ: IOS calibration and Data Sets 1–4",
+    "provider": "IPD / ScanLogiQ",
+    "source_url": "https://proteticke-komponenty.cz/en/scanlogiq-assistlogiq-uzivatelsky-navod.html",
+    "source_identity": {
+      "media_url": "https://proteticke-komponenty.cz/files/assistlogiq-workflow-datasets-1-4.mp4"
+    },
+    "status": "awaiting_authorized_media_or_captions",
+    "provider_caption_note": "no_exported_speech"
+  }
+]

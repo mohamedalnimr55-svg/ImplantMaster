@@ -1,0 +1,939 @@
+1
+00:00:02,165 --> 00:00:02,498
+Hi.
+
+2
+00:00:02,532 --> 00:00:07,493
+Today's lecture is what every general dentist should know about dental implants.
+
+3
+00:00:07,496 --> 00:00:12,766
+In general, I like to do this lecture for anyone who's a general dentist who
+
+4
+00:00:12,769 --> 00:00:15,992
+wants to know a little bit more about dental implants, what they're all about.
+
+5
+00:00:16,375 --> 00:00:22,626
+The main thing is, what I feel is that all dentists should really know some
+
+6
+00:00:22,729 --> 00:00:27,835
+basic information about dental implants, and unfortunately, it's not really
+
+7
+00:00:27,835 --> 00:00:29,989
+well taught at the undergraduate level.
+
+8
+00:00:30,062 --> 00:00:37,409
+You know, I remember back in my days at university in 1996 that indeed this topic
+
+9
+00:00:37,427 --> 00:00:39,419
+was touched on by maybe in a lecture.
+
+10
+00:00:39,994 --> 00:00:44,250
+So it's becoming more and more common that patients are having dental
+
+11
+00:00:44,250 --> 00:00:48,252
+implants, and you might find that in your dental practice there are more
+
+12
+00:00:48,252 --> 00:00:51,940
+and more patients that are coming from standard routine recalls that might
+
+13
+00:00:51,941 --> 00:00:54,453
+have had implants in the UK or abroad.
+
+14
+00:00:54,986 --> 00:00:57,989
+So the basics that you need to know about dental implants is
+
+15
+00:00:57,989 --> 00:01:00,182
+really the anatomy of an implant.
+
+16
+00:01:00,496 --> 00:01:05,994
+The main area to know is that the implant screw itself that goes in the bone, there
+
+17
+00:01:05,994 --> 00:01:08,788
+are over 300 different manufacturers.
+
+18
+00:01:08,817 --> 00:01:13,771
+They generally go by the same system of being an implant, the screw in
+
+19
+00:01:13,772 --> 00:01:17,670
+the bone, followed by an abutment that screws into the implant.
+
+20
+00:01:17,699 --> 00:01:22,133
+That could be an internal connection as we see here, and that's where
+
+21
+00:01:22,133 --> 00:01:25,987
+the abutment actually has a screw and it goes into the implant.
+
+22
+00:01:26,261 --> 00:01:30,353
+That connection could be a Morse taper or it could be a square taper.
+
+23
+00:01:30,467 --> 00:01:33,870
+And generally we use something called platform switching, which is a concept
+
+24
+00:01:33,870 --> 00:01:39,852
+where the butt joint between the abutment and the bone is it's away from the bone.
+
+25
+00:01:39,852 --> 00:01:42,194
+The platform is switched away from the bone.
+
+26
+00:01:42,776 --> 00:01:48,146
+We do that and current design does that because what we found is that
+
+27
+00:01:48,146 --> 00:01:52,335
+there's micro leakage of bacteria that causes bone loss, and we try to
+
+28
+00:01:52,339 --> 00:01:54,773
+keep that joint away from the bone.
+
+29
+00:01:55,423 --> 00:01:59,910
+So just a little bit that mainly you have an abutment and you have an implant.
+
+30
+00:02:00,109 --> 00:02:05,534
+And the main relevance for you is when the patient comes in, you may need to
+
+31
+00:02:05,545 --> 00:02:09,792
+tighten things up, and we're gonna go through that today as well with you. So
+
+32
+00:02:09,793 --> 00:02:15,161
+Here we see that the implant is placed in bone, and you may well have something
+
+33
+00:02:15,162 --> 00:02:17,163
+called a healing cap that you see.
+
+34
+00:02:17,441 --> 00:02:21,357
+So an implant surgeon may have placed the implant, and you might have the healing
+
+35
+00:02:21,361 --> 00:02:26,108
+cap, and that can be taken in and out after the implant is osseointegrated.
+
+36
+00:02:26,108 --> 00:02:27,520
+That means it's fused with the bone.
+
+37
+00:02:27,900 --> 00:02:31,411
+That particular process takes about four months after placement.
+
+38
+00:02:31,666 --> 00:02:35,140
+So indeed, you might see a patient with one of these little caps on, which
+
+39
+00:02:35,144 --> 00:02:36,887
+looks like a button flush with the gum.
+
+40
+00:02:37,596 --> 00:02:41,056
+When you take it out, you would need to use something called a hex
+
+41
+00:02:41,056 --> 00:02:42,777
+driver, and we'll go through that.
+
+42
+00:02:43,135 --> 00:02:48,664
+And there are various different sizes of hex driver for each
+
+43
+00:02:48,665 --> 00:02:50,334
+different manufacturer of implants.
+
+44
+00:02:50,337 --> 00:02:54,220
+But in general, the hexes come in different sizes.
+
+45
+00:02:54,230 --> 00:02:58,827
+For example, you could get a long one, which is a 1.2 hex,
+
+46
+00:02:58,828 --> 00:03:04,523
+a 1.25 hex, or you can get a specific star-shaped hex, sort
+
+47
+00:03:04,523 --> 00:03:09,911
+of configuration for a Straumann implant and a Unigrip configuration, as you can
+
+48
+00:03:09,912 --> 00:03:11,923
+see here, for a Nobel Biocare implant.
+
+49
+00:03:12,203 --> 00:03:15,286
+So it's very much so dependent on the implant system.
+
+50
+00:03:15,715 --> 00:03:19,371
+Now, if you don't know the implant system and nor does your patient, then
+
+51
+00:03:19,373 --> 00:03:21,647
+you can try out a few hex drivers.
+
+52
+00:03:22,013 --> 00:03:26,413
+And in general, what I feel every general practice should have is what
+
+53
+00:03:26,413 --> 00:03:30,864
+we call a multi-system kit, which has both long and short drivers.
+
+54
+00:03:31,294 --> 00:03:34,103
+You've also gotta consider that you've got to use a torque wrench,
+
+55
+00:03:34,103 --> 00:03:37,671
+and certain manufacturers are having different torques of insertion of
+
+56
+00:03:37,682 --> 00:03:41,275
+the abutment if you are to tighten them up or have different components.
+
+57
+00:03:41,888 --> 00:03:46,899
+If in doubt, just go finger tight if you can engage it or if you want to engage it.
+
+58
+00:03:47,129 --> 00:03:50,100
+If you have any doubt, send it to somebody more experienced who does
+
+59
+00:03:50,101 --> 00:03:52,726
+implants in the local area if it's something that you don't know.
+
+60
+00:03:53,145 --> 00:03:57,287
+But in general, one of the hexes will fit one of the implant systems.
+
+61
+00:03:57,587 --> 00:04:00,724
+They're generally the modern implants, say in the last ten years,
+
+62
+00:04:00,754 --> 00:04:02,734
+all have a fairly universal system.
+
+63
+00:04:03,683 --> 00:04:07,578
+So a universal kit is highly recommended that you use.
+
+64
+00:04:08,537 --> 00:04:13,264
+You might get a patient back who's had a crown, and on that crown you have a hole
+
+65
+00:04:13,264 --> 00:04:17,954
+in it and you see some composite, and then that crown's been screw retained, which
+
+66
+00:04:17,962 --> 00:04:22,589
+means that the composite should be filling the hole, and underneath the composite
+
+67
+00:04:22,590 --> 00:04:25,816
+you find either cotton roll or PTFE tape.
+
+68
+00:04:26,253 --> 00:04:29,754
+What that does is protect the head of the implant as you're drilling the
+
+69
+00:04:29,761 --> 00:04:34,022
+composite out, and then you can use something like a barbed broach to take
+
+70
+00:04:34,043 --> 00:04:37,352
+that small piece out, and then it'll give you a clean access to the head.
+
+71
+00:04:37,727 --> 00:04:42,080
+The reason we do that and we place this little plug over the actual screw head
+
+72
+00:04:42,081 --> 00:04:47,531
+is that if you're drilling composite, it can flow into the screw itself and
+
+73
+00:04:47,531 --> 00:04:49,680
+it'll block it, so you cannot unscrew it.
+
+74
+00:04:49,998 --> 00:04:55,119
+So that little bit of a cotton roll or PTFE tape that we place above the screw
+
+75
+00:04:55,121 --> 00:04:59,832
+head allows us to take it out cleanly once we've drilled all that composite out
+
+76
+00:04:59,863 --> 00:05:01,897
+and try to get that hex driver on there.
+
+77
+00:05:02,470 --> 00:05:07,111
+The main advantages of having it screw retained is it's retrievable.
+
+78
+00:05:07,491 --> 00:05:10,756
+However, we do find now that they tend to loosen a little bit
+
+79
+00:05:10,759 --> 00:05:12,805
+more, more often than not.
+
+80
+00:05:13,602 --> 00:05:16,470
+The other prosthesis is a cement retained prosthesis.
+
+81
+00:05:16,477 --> 00:05:22,422
+It's effectively where we put the, um, we put the abutment straight
+
+82
+00:05:22,432 --> 00:05:25,832
+onto the implant, tighten that up, and it's crown and bridge.
+
+83
+00:05:25,832 --> 00:05:28,137
+We cement a crown on top of it.
+
+84
+00:05:28,505 --> 00:05:32,236
+It's gone out of fashion in general because of the advent of what we call
+
+85
+00:05:32,240 --> 00:05:38,018
+cementitis, or inflammation around the cement at the bottom, and
+
+86
+00:05:38,018 --> 00:05:42,591
+it was mostly true because a lot of people who were restoring implants,
+
+87
+00:05:42,601 --> 00:05:45,892
+be it the surgeons, didn't know where to actually put the margins, which
+
+88
+00:05:45,893 --> 00:05:48,372
+were dictated by the laboratories.
+
+89
+00:05:49,009 --> 00:05:51,296
+And the laboratories have models and they put the margins near
+
+90
+00:05:51,299 --> 00:05:53,737
+the head of the implant and you couldn't get that cement out.
+
+91
+00:05:54,144 --> 00:05:58,265
+But for juxtagingival or supragingival margins, it doesn't pose as much
+
+92
+00:05:58,267 --> 00:05:59,800
+of a problem as people think.
+
+93
+00:06:00,293 --> 00:06:03,424
+The other thing about cement retained prosthesis is they do have advantages
+
+94
+00:06:03,429 --> 00:06:07,554
+because they generally have a cement lute gap, so they tend to be more passive than,
+
+95
+00:06:07,925 --> 00:06:12,346
+than the actual screw retained, unless they're done with a very, very good
+
+96
+00:06:12,348 --> 00:06:16,613
+laboratory using laser welding, et cetera, to make it passive on the implants.
+
+97
+00:06:16,613 --> 00:06:19,996
+If you have two implants and you create tension with the screwing down
+
+98
+00:06:19,996 --> 00:06:23,987
+of your prosthesis, that can cause problems and that can cause bone loss.
+
+99
+00:06:24,747 --> 00:06:30,145
+Okay, so the main thing is if it is cement retained and it becomes loose,
+
+100
+00:06:30,228 --> 00:06:34,321
+it generally means that unless that crown has been put on with temporary
+
+101
+00:06:34,323 --> 00:06:39,612
+cement, and even then they're quite difficult to take off, you need to try
+
+102
+00:06:39,615 --> 00:06:44,081
+to pry it off with perhaps giving some LA, using some forceps and a bit of a
+
+103
+00:06:44,114 --> 00:06:46,598
+cushioning tissue to try to pry it off.
+
+104
+00:06:46,947 --> 00:06:50,623
+Failing that, it does mean that you have to drill through the crown
+
+105
+00:06:50,632 --> 00:06:55,487
+to try to make it a screw retained or destroy the crown to get to the
+
+106
+00:06:55,495 --> 00:06:57,491
+bottom of the abutment itself.
+
+107
+00:06:57,775 --> 00:07:01,579
+It can be quite a long-winded procedure, and if you're unfamiliar with your
+
+108
+00:07:01,658 --> 00:07:05,031
+implant system, something that you should really refer on to somebody
+
+109
+00:07:05,031 --> 00:07:08,508
+who does this quite commonly, because it's something that does take a little
+
+110
+00:07:08,508 --> 00:07:12,982
+bit of finesse to actually remove a crown and actually save an implant.
+
+111
+00:07:13,822 --> 00:07:18,406
+In some cases, if you do drill through the screw head as well, you basically stuff
+
+112
+00:07:18,407 --> 00:07:20,354
+the implant, and you'd need a new implant.
+
+113
+00:07:20,354 --> 00:07:24,286
+So you've gotta consider that as a risk and discuss that with your patients.
+
+114
+00:07:25,150 --> 00:07:29,241
+The other thing you need to know is about peri-implant soft tissue, and this is
+
+115
+00:07:29,248 --> 00:07:31,216
+something again that you need to see.
+
+116
+00:07:31,305 --> 00:07:34,727
+So here we see a case where we've got a full arch prosthesis
+
+117
+00:07:34,736 --> 00:07:37,205
+that's evidently cement retained.
+
+118
+00:07:37,529 --> 00:07:41,394
+There's been some recession, and there's a big lack of keratinized mucosa.
+
+119
+00:07:41,722 --> 00:07:45,029
+And one of the big no-nos are these muscle pulls that you can see, and that
+
+120
+00:07:45,056 --> 00:07:50,251
+often leads to recession and repeated infection or pus around the implants.
+
+121
+00:07:50,640 --> 00:07:55,003
+It's peri-mucositis that we define it as, where no bone loss is seen, but
+
+122
+00:07:55,003 --> 00:08:00,212
+you'll see early pus, no mobility, generally pain-free like any other perio.
+
+123
+00:08:00,726 --> 00:08:04,123
+We're also seeing that quite commonly in patients that have
+
+124
+00:08:04,138 --> 00:08:07,009
+pre-existing perio or untreated perio.
+
+125
+00:08:07,394 --> 00:08:09,748
+They're more susceptible because those bugs tend to
+
+126
+00:08:09,748 --> 00:08:11,586
+populate those implant surfaces.
+
+127
+00:08:11,998 --> 00:08:16,784
+So pus, inflammation, bleeding are all those sort of signs that you can see.
+
+128
+00:08:17,168 --> 00:08:22,707
+If you don't see any bone loss, it's early peri-mucositis, and again, refer
+
+129
+00:08:22,707 --> 00:08:27,437
+to, referral to the person who placed it or a periodontist is recommended.
+
+130
+00:08:27,962 --> 00:08:31,094
+So we need to check out those sort of areas.
+
+131
+00:08:31,993 --> 00:08:35,480
+So and there are ways to manage peri-mucositis.
+
+132
+00:08:35,534 --> 00:08:41,357
+Peri-implantitis is where you've had a long-standing chronic inflammatory
+
+133
+00:08:41,357 --> 00:08:47,294
+process around the implant itself, which has led to bone loss, granulation,
+
+134
+00:08:47,656 --> 00:08:52,313
+invagination of fibroblastic tissues around the actual implant, which
+
+135
+00:08:52,313 --> 00:08:54,403
+could be three hundred and sixty degrees.
+
+136
+00:08:54,759 --> 00:08:57,605
+And this really needs to be assessed by somebody who knows what they're
+
+137
+00:08:57,605 --> 00:09:01,530
+doing because sometimes we're able to graft the sites, disinfect the
+
+138
+00:09:01,531 --> 00:09:03,924
+implant threads, and clean things out.
+
+139
+00:09:04,354 --> 00:09:08,597
+So if you do see a lot of pocketing, a lot of inflammation around the actual
+
+140
+00:09:08,598 --> 00:09:12,021
+implant itself and your X-rays look like this one, where you've got a
+
+141
+00:09:12,021 --> 00:09:16,425
+very classical pocketing kind of bone loss, you need to refer to someone
+
+142
+00:09:16,431 --> 00:09:20,553
+who knows what they're doing or advise the patient there's a diagnosis that
+
+143
+00:09:20,553 --> 00:09:24,802
+you've made of peri-implantitis, and you're seeing bone loss.
+
+144
+00:09:24,848 --> 00:09:28,987
+Now, this could be progressive, or it could need intervention, but we just
+
+145
+00:09:28,996 --> 00:09:34,477
+have to work this out on what needs to be done here. Everything that you
+
+146
+00:09:34,477 --> 00:09:38,460
+record during your six-monthly recalls, we generally say that you would take
+
+147
+00:09:38,462 --> 00:09:41,116
+an intraoral periapical view yearly.
+
+148
+00:09:41,694 --> 00:09:44,330
+You need to take the baseline pockets at restoration.
+
+149
+00:09:44,334 --> 00:09:48,810
+So pockets don't mean much or pocket depth doesn't mean much around implants
+
+150
+00:09:48,814 --> 00:09:52,642
+because what you've really got to do is you've really got to know what,
+
+151
+00:09:52,676 --> 00:09:54,488
+what the pockets were originally.
+
+152
+00:09:54,922 --> 00:09:56,361
+So let me give you an example.
+
+153
+00:09:56,548 --> 00:10:00,310
+If you had a tooth and it was an upper seven, which was an implant,
+
+154
+00:10:00,332 --> 00:10:03,495
+and when you placed the crown, you had a lot of thickness of gum.
+
+155
+00:10:04,044 --> 00:10:08,484
+Now, if you probe that and measured the pocket at the point of restoration,
+
+156
+00:10:08,754 --> 00:10:10,411
+you probably have a ten mil pocket.
+
+157
+00:10:10,672 --> 00:10:13,304
+That doesn't mean that's an infected pocket or it's, it's
+
+158
+00:10:13,336 --> 00:10:14,946
+pocketing like around teeth.
+
+159
+00:10:15,252 --> 00:10:20,131
+It means you just had a lot of gum to start with and very thick gum.
+
+160
+00:10:20,507 --> 00:10:24,484
+So therefore, that would be your baseline pocket chart on three, and
+
+161
+00:10:24,484 --> 00:10:28,254
+then you can compare that in a yearly basis to see if that's getting any
+
+162
+00:10:28,254 --> 00:10:32,506
+worse, and look at the obvious signs of inflammation as you go along.
+
+163
+00:10:33,198 --> 00:10:37,795
+You need to compare your intraoral X-rays again from the point of the
+
+164
+00:10:37,796 --> 00:10:41,818
+restoration placed on the implant to one year, two years down the line.
+
+165
+00:10:42,432 --> 00:10:46,140
+The clinical evidence leads to the fact that point two millimeters
+
+166
+00:10:46,140 --> 00:10:47,977
+of loss a year was acceptable.
+
+167
+00:10:48,012 --> 00:10:51,711
+But nowadays, with modern techniques, we shouldn't be getting any at
+
+168
+00:10:51,721 --> 00:10:53,879
+all or the zero bone loss concept.
+
+169
+00:10:54,150 --> 00:10:58,778
+Again, another interesting area that we can dive into in a lot
+
+170
+00:10:58,778 --> 00:11:01,442
+more detail during our courses.
+
+171
+00:11:02,923 --> 00:11:08,048
+So to summarize warning signs for failures of implants, originally stated in the
+
+172
+00:11:08,050 --> 00:11:12,872
+clinical evidence by Albrektsson was pus, bleeding, mobility, any pain that you
+
+173
+00:11:12,875 --> 00:11:15,341
+get, you need to assess what's going on.
+
+174
+00:11:15,600 --> 00:11:20,782
+If it's pus or bleeding, peri-mucositis or peri-implantitis, mobility may be
+
+175
+00:11:20,883 --> 00:11:24,685
+actually screw loosening, so you have to see the components in sections.
+
+176
+00:11:24,890 --> 00:11:29,624
+So it's either from the crown cement lute going, to the crown loosening,
+
+177
+00:11:30,216 --> 00:11:34,811
+to the abutment loosening at the abutment level, or worst case scenario,
+
+178
+00:11:34,892 --> 00:11:36,613
+the actual implant being mobile.
+
+179
+00:11:37,107 --> 00:11:39,078
+So implants are not like teeth.
+
+180
+00:11:39,417 --> 00:11:41,936
+They're effectively ankylosed onto bone.
+
+181
+00:11:41,959 --> 00:11:44,957
+If the implant is mobile, there is no recovery.
+
+182
+00:11:44,986 --> 00:11:46,547
+That implant has failed.
+
+183
+00:11:46,952 --> 00:11:49,694
+You can't really recover a mobile implant.
+
+184
+00:11:49,715 --> 00:11:51,424
+There's no grading of one, two, three.
+
+185
+00:11:51,424 --> 00:11:52,985
+It's just mobile or not mobile.
+
+186
+00:11:53,860 --> 00:11:57,512
+It's also really important to know that when you are referring for implants,
+
+187
+00:11:57,512 --> 00:11:59,673
+that you keep to a five-to-five rule.
+
+188
+00:11:59,968 --> 00:12:04,439
+That means you need 10 teeth shortened dental arch into the occlusion.
+
+189
+00:12:04,444 --> 00:12:08,632
+So if you had a patient with a lower four-to-four who wanted an upper
+
+190
+00:12:08,633 --> 00:12:11,689
+central replaced, you couldn't do it because they're insufficient
+
+191
+00:12:11,985 --> 00:12:14,895
+actual teeth to distribute the force.
+
+192
+00:12:15,337 --> 00:12:19,057
+Now, the slightly gray area here is when they have a six in occlusion with an
+
+193
+00:12:19,068 --> 00:12:21,302
+upper six, and they've got four to four.
+
+194
+00:12:21,303 --> 00:12:24,226
+Well, one could argue the force distribution is equivalent
+
+195
+00:12:24,226 --> 00:12:27,583
+to a five-to-five, but it's very much so individual.
+
+196
+00:12:27,594 --> 00:12:32,962
+So I would definitely take that into consideration in this kind of area.
+
+197
+00:12:33,364 --> 00:12:38,887
+Furthermore, once you're doing the five-to-five rule, understand that
+
+198
+00:12:38,888 --> 00:12:43,883
+patients who just want the one done, they will be told by their implant surgeon
+
+199
+00:12:43,915 --> 00:12:45,689
+that they need a five-to-five bite.
+
+200
+00:12:46,920 --> 00:12:48,151
+Implant occlusion.
+
+201
+00:12:48,298 --> 00:12:52,838
+Now, this is a really interesting yet complex area, but the first thing
+
+202
+00:12:52,838 --> 00:12:57,829
+we've got to actually look at is the considerations or the differences between
+
+203
+00:12:57,829 --> 00:13:01,210
+a natural tooth and a dental implant.
+
+204
+00:13:01,240 --> 00:13:05,694
+And what we're seeing more and more is that a natural tooth
+
+205
+00:13:05,710 --> 00:13:07,650
+has proprioceptive fibers.
+
+206
+00:13:07,663 --> 00:13:10,408
+You can feel when you're biting on a natural tooth.
+
+207
+00:13:10,408 --> 00:13:13,309
+You can't really feel when you're biting on a dental implant.
+
+208
+00:13:13,769 --> 00:13:17,948
+You can't really see those sort of elements and things.
+
+209
+00:13:18,069 --> 00:13:21,520
+You've got to actually understand that because of that, your
+
+210
+00:13:21,521 --> 00:13:25,223
+patient could be putting excessive forces through the tooth itself.
+
+211
+00:13:25,814 --> 00:13:29,742
+So natural teeth are associated with high occlusal awareness.
+
+212
+00:13:30,450 --> 00:13:35,715
+The lack of proprioception and basically the absence of the periodontal shock
+
+213
+00:13:35,736 --> 00:13:42,168
+within the tooth is often associated with the problems with the implant
+
+214
+00:13:42,174 --> 00:13:46,556
+prostheses breaking and excessive occlusal trauma onto the patient.
+
+215
+00:13:46,910 --> 00:13:50,902
+So when you are treating bruxists or patients who actually come with a broken
+
+216
+00:13:50,903 --> 00:13:55,887
+tooth, you've got to really think about the occlusion, what you're doing, and
+
+217
+00:13:55,897 --> 00:14:02,763
+always remember that a natural tooth is a better overall longer-lasting element
+
+218
+00:14:02,778 --> 00:14:05,031
+in someone's mouth than an implant.
+
+219
+00:14:05,039 --> 00:14:10,729
+And an implant is to really treat a terminal tooth or a missing tooth.
+
+220
+00:14:10,828 --> 00:14:14,898
+It's not elective to remove a tooth that could be saved by something
+
+221
+00:14:14,898 --> 00:14:16,451
+or couldn't be saved by something.
+
+222
+00:14:16,845 --> 00:14:19,207
+So we've got to really work that out.
+
+223
+00:14:21,154 --> 00:14:22,390
+Implants do fracture.
+
+224
+00:14:22,475 --> 00:14:25,771
+Here we see an implant that's actually broken, and it's fractured,
+
+225
+00:14:25,771 --> 00:14:29,983
+and sometimes when it's loose or you have pus or mobility, it could
+
+226
+00:14:29,994 --> 00:14:31,261
+be the implant that's fractured.
+
+227
+00:14:31,261 --> 00:14:35,239
+We often find that when we try to tighten something up, that we
+
+228
+00:14:35,264 --> 00:14:40,953
+are seeing that it's not actually tightening, and then what do we do?
+
+229
+00:14:41,483 --> 00:14:44,347
+We have to refer for explantation and replacement
+
+230
+00:14:44,347 --> 00:14:45,993
+of the implant and consider it.
+
+231
+00:14:46,304 --> 00:14:50,704
+But implant fracture with bruxists is becoming more and more common these days.
+
+232
+00:14:52,166 --> 00:14:56,245
+Remember, with implant positioning, you can't assess it via 2D X-ray.
+
+233
+00:14:56,261 --> 00:15:01,361
+You've got to look at this carefully.
+
+234
+00:15:02,160 --> 00:15:04,788
+Okay, so there are some basics for you today.
+
+235
+00:15:05,120 --> 00:15:09,534
+We'll continue this series of lectures to give you some more tips as we go along.

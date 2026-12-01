@@ -1,0 +1,55 @@
+1
+00:00:34,000 --> 00:00:53,000
+Chapter: Planning
+
+2
+00:00:53,000 --> 00:01:14,000
+Chapter: Local anesthesia
+
+3
+00:01:14,000 --> 00:01:58,000
+Chapter: Extraction
+
+4
+00:01:58,000 --> 00:03:10,000
+Chapter: Incision and flap
+
+5
+00:03:10,000 --> 00:04:07,000
+Chapter: Drilling sequence
+
+6
+00:04:07,000 --> 00:06:34,000
+Chapter: Implant placement
+
+7
+00:06:34,000 --> 00:07:11,000
+Chapter: Healing cap
+
+8
+00:07:11,000 --> 00:07:29,000
+Chapter: Collagen sponge
+
+9
+00:07:29,000 --> 00:09:13,000
+Chapter: Suturing
+
+10
+00:09:13,000 --> 00:10:13,000
+Chapter: Impression
+
+11
+00:10:13,000 --> 00:10:40,000
+Chapter: Laboratory bridge
+
+12
+00:10:40,000 --> 00:11:17,000
+Chapter: Abutment placement
+
+13
+00:11:17,000 --> 00:11:34,000
+Chapter: Bridge cementation
+
+14
+00:11:34,000 --> 00:11:52,000
+Chapter: Before and after

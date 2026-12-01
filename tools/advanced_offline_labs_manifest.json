@@ -1,0 +1,314 @@
+[
+  {
+    "id": 65,
+    "group": 1,
+    "ar": "Surgery Lab: preflight and stop decisions",
+    "en": "Surgery Lab: preflight and stop decisions",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/surgical-complications-and-management/241",
+    "mins": 1.06,
+    "focus": "Five narrated decision and verification scenes; schematic training, not a surgical demonstration. Record the actual implant identity, position, stability measurements, healing component and any deviation from the plan. Discuss how the deviation changes follow-up and restoration.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Record the actual implant identity, position, stability measurements, healing component and any deviation from the plan. Discuss how the deviation changes follow-up and restoration.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain each decision, identify a stop criterion, and demonstrate the relevant checks on a training model with your mentor.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:11,317\nعلى موديل تدريبي، طابق الكراون المخطط ومسار الزرعة\nوالموقع مع سجل الحالة. لا تبدأ لو كان الموقع أو التشريح\nأو الخطة غير مؤكدة.\n\n2\n00:00:11,417 --> 00:00:23,150\nحدد عائلة الزرعة وتعليماتها الحالية. رتب أدوات الحفر\nوالمفكات وأدوات التحقق من العمق المتوافقة قبل الجراحة\nالتدريبية.\n\n3\n00:00:23,250 --> 00:00:36,237\nاستخدم المحور المخطط والموديل لتقييم المسار الأولي. تحقق\nمن الاتجاه والعمق المتاح قبل المتابعة؛ لا تضح بالموضع\nالتركيبي لمجرد وجود العظم.\n\n4\n00:00:36,337 --> 00:00:50,070\nالتغير غير المتوقع في المقاومة أو عدم تأكد العمق أو ضعف\nالرؤية أو الاشتباه في إصابة تشريحية يستدعي التوقف وإعادة\nالتقييم، لا متابعة التسلسل دون تحقق.\n\n5\n00:00:50,170 --> 00:01:03,737\nسجل هوية الزرعة الفعلية وموضعها وقياسات الثبات ومكون\nالالتئام وأي اختلاف عن الخطة. ناقش تأثير الاختلاف على\nالمتابعة والتركيب.\n",
+      "en": "1\n00:00:00,000 --> 00:00:11,317\nOn a training model, match the planned crown, implant\ntrajectory and site to the case record. Do not start if\nthe site, anatomy or plan is uncertain.\n\n2\n00:00:11,417 --> 00:00:23,150\nFind the exact implant family and its current\ninstructions. Lay out the matching drills, drivers and\ndepth verification tools before the simulated surgery.\n\n3\n00:00:23,250 --> 00:00:36,237\nUse the planned axis and the training model to assess\nthe initial trajectory. Confirm direction and available\ndepth before progressing; do not chase bone at the\nexpense of the restoration.\n\n4\n00:00:36,337 --> 00:00:50,070\nAn unexpected change in resistance, uncertain depth,\ninadequate visibility or a suspected anatomical injury\nrequires stopping and reassessing, not continuing the\nplanned sequence blindly.\n\n5\n00:00:50,170 --> 00:01:03,737\nRecord the actual implant identity, position, stability\nmeasurements, healing component and any deviation from\nthe plan. Discuss how the deviation changes follow-up\nand restoration.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "On a training model, match the planned crown, implant trajectory and site to the case record. Do not start if the site, anatomy or plan is uncertain.",
+        "Find the exact implant family and its current instructions. Lay out the matching drills, drivers and depth verification tools before the simulated surgery.",
+        "Use the planned axis and the training model to assess the initial trajectory. Confirm direction and available depth before progressing; do not chase bone at the expense of the restoration.",
+        "An unexpected change in resistance, uncertain depth, inadequate visibility or a suspected anatomical injury requires stopping and reassessing, not continuing the planned sequence blindly.",
+        "Record the actual implant identity, position, stability measurements, healing component and any deviation from the plan. Discuss how the deviation changes follow-up and restoration."
+      ],
+      "review": "What is the final training deliverable? Record the actual implant identity, position, stability measurements, healing component and any deviation from the plan. Discuss how the deviation changes follow-up and restoration.",
+      "timeline": null,
+      "reference": {
+        "name": "ITI consensus / learning module or EFP clinical guideline",
+        "url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/surgical-complications-and-management/241"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/65.mp4",
+    "original_simulation": true,
+    "duration_seconds": 63.860026,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 63737,
+      "duration_seconds": 63.860026,
+      "sha256_ar": "16ee75050e9a3c643664a20e581724873f81bd86a8a07bbca31a5da6b5426fb2",
+      "sha256_en": "838706956895420fe0fe761a807d167ca4b536afdeb60e38213c8463e145ef7e"
+    },
+    "workflow": "osteotomy"
+  },
+  {
+    "id": 66,
+    "group": 1,
+    "ar": "Healing Lab: stability and loading",
+    "en": "Healing Lab: stability and loading",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/implant-placement-and-loading-protocols/1802",
+    "mins": 1.03,
+    "focus": "Five narrated decision and verification scenes; schematic training, not a surgical demonstration. Before definitive restoration, review healing, symptoms, tissue health, component compatibility and the original plan. Document the reason for proceeding or delaying.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Before definitive restoration, review healing, symptoms, tissue health, component compatibility and the original plan. Document the reason for proceeding or delaying.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain each decision, identify a stop criterion, and demonstrate the relevant checks on a training model with your mentor.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:12,317\nتوقيت الزراعة يحدد وقت إدخال الزرعة بالنسبة للخلع. توقيت\nالتحميل يحدد وقت تحميل التركيبة وظيفيًا. القراران\nمنفصلان.\n\n2\n00:00:12,417 --> 00:00:25,150\nيعكس عزم الإدخال مقاومة الدوران أثناء الزراعة. ويقيس\nتحليل تردد الرنين جانبًا آخر من الثبات. لا يضمن أي منهما\nالاندماج العظمي وحده.\n\n3\n00:00:25,250 --> 00:00:37,405\nالالتئام المدفون والالتئام عبر المخاطية استراتيجيتان\nمختلفتان. راع الثبات والأنسجة وزيادة العظم ونظام الزرعة\nقبل الاختيار مع المشرف.\n\n4\n00:00:37,505 --> 00:00:48,822\nلا تجعل وعد المريض بسن في اليوم نفسه يتجاوز المعايير\nالإكلينيكية. إذا لم تتحقق معايير التحميل فراجع خطة\nالتركيبة المؤقتة والتحميل.\n\n5\n00:00:48,922 --> 00:01:01,581\nقبل التركيب النهائي راجع الالتئام والأعراض وصحة الأنسجة\nوتوافق المكونات والخطة الأصلية. وثق سبب المتابعة أو\nالتأجيل.\n",
+      "en": "1\n00:00:00,000 --> 00:00:12,317\nPlacement timing describes when the implant is inserted\nrelative to extraction. Loading timing describes when\nthe prosthesis is functionally loaded. These are\nseparate decisions.\n\n2\n00:00:12,417 --> 00:00:25,150\nInsertion torque reflects rotational resistance during\nplacement. Resonance frequency analysis measures\nanother aspect of stability. Neither is a stand-alone\nguarantee of integration.\n\n3\n00:00:25,250 --> 00:00:37,405\nSubmerged and transmucosal healing are different\nstrategies. Consider stability, tissue conditions,\naugmentation and the implant system before choosing\nwith your supervisor.\n\n4\n00:00:37,505 --> 00:00:48,822\nA promised same-day tooth must not override the\nclinical criteria. If the loading criteria are not met,\nrevise the temporary restoration and loading plan.\n\n5\n00:00:48,922 --> 00:01:01,581\nBefore definitive restoration, review healing,\nsymptoms, tissue health, component compatibility and\nthe original plan. Document the reason for proceeding\nor delaying.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "Placement timing describes when the implant is inserted relative to extraction. Loading timing describes when the prosthesis is functionally loaded. These are separate decisions.",
+        "Insertion torque reflects rotational resistance during placement. Resonance frequency analysis measures another aspect of stability. Neither is a stand-alone guarantee of integration.",
+        "Submerged and transmucosal healing are different strategies. Consider stability, tissue conditions, augmentation and the implant system before choosing with your supervisor.",
+        "A promised same-day tooth must not override the clinical criteria. If the loading criteria are not met, revise the temporary restoration and loading plan.",
+        "Before definitive restoration, review healing, symptoms, tissue health, component compatibility and the original plan. Document the reason for proceeding or delaying."
+      ],
+      "review": "What is the final training deliverable? Before definitive restoration, review healing, symptoms, tissue health, component compatibility and the original plan. Document the reason for proceeding or delaying.",
+      "timeline": null,
+      "reference": {
+        "name": "ITI consensus / learning module or EFP clinical guideline",
+        "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/implant-placement-and-loading-protocols/1802"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/66.mp4",
+    "original_simulation": true,
+    "duration_seconds": 61.7039,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 61581,
+      "duration_seconds": 61.7039,
+      "sha256_ar": "a59868d96f65fe2638af4e0cbf7700be790f29f145ad399f243422f120f7fa5f",
+      "sha256_en": "db54d8fa27b688dcfe1c2dca060bad85371925a379871963ba68862759acd774"
+    },
+    "workflow": "healing"
+  },
+  {
+    "id": 67,
+    "group": 2,
+    "ar": "Crown Lab: delivery and verification",
+    "en": "Crown Lab: delivery and verification",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/survival-and-complication-rates-of-implant-supported-fixed-prostheses-over-the-last-decades/1317",
+    "mins": 1.07,
+    "focus": "Five narrated decision and verification scenes; schematic training, not a surgical demonstration. Document delivery, tissue health and radiographic findings when indicated. Teach cleaning access and arrange risk-based follow-up. Keep the implant and restorative part record.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Document delivery, tissue health and radiographic findings when indicated. Teach cleaning access and arrange risk-based follow-up. Keep the implant and restorative part record.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain each decision, identify a stop criterion, and demonstrate the relevant checks on a training model with your mentor.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:12,585\nعلى موديل، تحقق من مطابقة التركيبة لنظام الزرعة وطلب\nالمعمل. افحص المسمار والاتصال وشكل البزوغ ومسار الوصول\nقبل التجربة.\n\n2\n00:00:12,685 --> 00:00:24,596\nقيّم الجلوس الكامل ونقاط التماس دون استخدام المسمار\nلإجبار تركيبة غير متطابقة على الجلوس. استخدم التحقق\nبالأشعة عند الحاجة الإكلينيكية.\n\n3\n00:00:24,696 --> 00:00:37,203\nافحص نقاط الإطباق المخططة في الإطباق الأعظمي والحركات\nالجانبية والأمامية. حدد التحميل الزائد أو غير الملائم\nوراجع خطة الإطباق الخاصة بالحالة مع المشرف.\n\n4\n00:00:37,303 --> 00:00:50,286\nاستخدم المفك وعزم الشد المعتمدين من الشركة للمسمار\nالنهائي. سجل القيمة المطبقة وهوية المكون؛ لا تنقل قيم\nالعزم من نظام آخر.\n\n5\n00:00:50,386 --> 00:01:04,036\nوثق التسليم وصحة الأنسجة ونتائج الأشعة عند الحاجة. علم\nالمريض الوصول للتنظيف ورتب متابعة حسب الخطورة. احتفظ بسجل\nالزرعة والمكونات التركيبية.\n",
+      "en": "1\n00:00:00,000 --> 00:00:12,585\nOn a model, check that the restoration matches the\nimplant system and prescription. Inspect the screw,\ninterface, emergence profile and access path before\ntrying it in.\n\n2\n00:00:12,685 --> 00:00:24,596\nEvaluate complete seating and contacts without using\nthe screw to force a misfitting restoration into\nposition. Use radiographic verification when clinically\nindicated.\n\n3\n00:00:24,696 --> 00:00:37,203\nCheck the planned contacts in maximum intercuspation\nand excursions. Identify excessive or unfavorable\nloading and review the case-specific occlusal scheme\nwith your mentor.\n\n4\n00:00:37,303 --> 00:00:50,286\nUse the exact manufacturer-approved driver and torque\nfor the definitive screw. Record the applied value and\ncomponent identity; do not borrow torque values from\nanother system.\n\n5\n00:00:50,386 --> 00:01:04,036\nDocument delivery, tissue health and radiographic\nfindings when indicated. Teach cleaning access and\narrange risk-based follow-up. Keep the implant and\nrestorative part record.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "On a model, check that the restoration matches the implant system and prescription. Inspect the screw, interface, emergence profile and access path before trying it in.",
+        "Evaluate complete seating and contacts without using the screw to force a misfitting restoration into position. Use radiographic verification when clinically indicated.",
+        "Check the planned contacts in maximum intercuspation and excursions. Identify excessive or unfavorable loading and review the case-specific occlusal scheme with your mentor.",
+        "Use the exact manufacturer-approved driver and torque for the definitive screw. Record the applied value and component identity; do not borrow torque values from another system.",
+        "Document delivery, tissue health and radiographic findings when indicated. Teach cleaning access and arrange risk-based follow-up. Keep the implant and restorative part record."
+      ],
+      "review": "What is the final training deliverable? Document delivery, tissue health and radiographic findings when indicated. Teach cleaning access and arrange risk-based follow-up. Keep the implant and restorative part record.",
+      "timeline": null,
+      "reference": {
+        "name": "ITI consensus / learning module or EFP clinical guideline",
+        "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/survival-and-complication-rates-of-implant-supported-fixed-prostheses-over-the-last-decades/1317"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/67.mp4",
+    "original_simulation": true,
+    "duration_seconds": 64.159343,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 64036,
+      "duration_seconds": 64.159343,
+      "sha256_ar": "a2b37829838b70efcdaed87b2dc61669e65e929c3ccf7b22f43b0b10cc14541d",
+      "sha256_en": "8203acd5f41afab44979d95d6186dfaa779f130632ced59a3093df795acfd8ad"
+    },
+    "workflow": "delivery"
+  },
+  {
+    "id": 68,
+    "group": 4,
+    "ar": "Sinus Lab: approach selection",
+    "en": "Sinus Lab: approach selection",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/principles-of-sinus-floor-elevation/4301",
+    "mins": 1.07,
+    "focus": "Five narrated decision and verification scenes; schematic training, not a surgical demonstration. A suspected membrane perforation or sinus pathology changes the plan. Do not continue by default. Practice on a model and obtain specialist training before patient treatment.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "A suspected membrane perforation or sinus pathology changes the plan. Do not continue by default. Practice on a model and obtain specialist training before patient treatment.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain each decision, identify a stop criterion, and demonstrate the relevant checks on a training model with your mentor.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:13,650\nقارن مقاطع افتراضية للفك العلوي الخلفي. قيّم العظم المتاح\nوأرضية الجيب وتشريحه وأي مرض ذي صلة في الأشعة الفعلية قبل\nتخطيط زيادة العظم.\n\n2\n00:00:13,750 --> 00:00:25,983\nاختبر أولًا هل يمكن لمقاس زرعة بديل أو خطة تركيبية أخرى\nتحقيق الأهداف دون زيادة العظم. راجع الأدلة ودواعي\nالاستخدام المعتمدة.\n\n3\n00:00:26,083 --> 00:00:39,900\nيختلف الرفع عبر العرف والنافذة الجانبية في الوصول ودواعي\nالاستخدام. يعتمد الاختيار على الزيادة المطلوبة والتشريح\nوالعظم المتبقي والخبرة، لا قاعدة ارتفاع واحدة.\n\n4\n00:00:40,000 --> 00:00:50,829\nقيّم إمكانية تثبيت الزرعة المخططة في العظم الأصلي. لو\nتعذر ذلك قد تكون الخطة المرحلية أو خطة بديلة أنسب.\n\n5\n00:00:50,929 --> 00:01:04,079\nالاشتباه في انثقاب الغشاء أو مرض الجيب يغير الخطة. لا\nتستمر تلقائيًا. تدرب على موديل واحصل على تدريب متخصص قبل\nعلاج المرضى.\n",
+      "en": "1\n00:00:00,000 --> 00:00:13,650\nCompare fictional posterior maxillary cross sections.\nEvaluate the available bone, sinus floor, sinus anatomy\nand relevant pathology on the actual scan before\nplanning augmentation.\n\n2\n00:00:13,750 --> 00:00:25,983\nFirst test whether an alternative implant dimension or\nrestorative plan could meet the treatment objectives\nwithout augmentation. Check the evidence and approved\nindications.\n\n3\n00:00:26,083 --> 00:00:39,900\nTranscrestal and lateral approaches differ in access\nand indications. Selection depends on the required\ngain, anatomy, residual bone and clinical expertise,\nnot a single height rule.\n\n4\n00:00:40,000 --> 00:00:50,829\nConsider whether the planned implant can be stabilized\nin native bone. If that cannot be achieved, a staged\napproach or another plan may be preferable.\n\n5\n00:00:50,929 --> 00:01:04,079\nA suspected membrane perforation or sinus pathology\nchanges the plan. Do not continue by default. Practice\non a model and obtain specialist training before\npatient treatment.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "Compare fictional posterior maxillary cross sections. Evaluate the available bone, sinus floor, sinus anatomy and relevant pathology on the actual scan before planning augmentation.",
+        "First test whether an alternative implant dimension or restorative plan could meet the treatment objectives without augmentation. Check the evidence and approved indications.",
+        "Transcrestal and lateral approaches differ in access and indications. Selection depends on the required gain, anatomy, residual bone and clinical expertise, not a single height rule.",
+        "Consider whether the planned implant can be stabilized in native bone. If that cannot be achieved, a staged approach or another plan may be preferable.",
+        "A suspected membrane perforation or sinus pathology changes the plan. Do not continue by default. Practice on a model and obtain specialist training before patient treatment."
+      ],
+      "review": "What is the final training deliverable? A suspected membrane perforation or sinus pathology changes the plan. Do not continue by default. Practice on a model and obtain specialist training before patient treatment.",
+      "timeline": null,
+      "reference": {
+        "name": "ITI consensus / learning module or EFP clinical guideline",
+        "url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/principles-of-sinus-floor-elevation/4301"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/68.mp4",
+    "original_simulation": true,
+    "duration_seconds": 64.202067,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 64079,
+      "duration_seconds": 64.202067,
+      "sha256_ar": "8af4b7b3a9441e28f699109e26a783a10487e141505eeb015609cb83ee90922a",
+      "sha256_en": "572087767d978c9cd0cba9dbb0dc8230d5ad4c580e1e8d32fd192321e92164a8"
+    },
+    "workflow": "sinus"
+  },
+  {
+    "id": 69,
+    "group": 5,
+    "ar": "Full-Arch Lab: restoration first",
+    "en": "Full-Arch Lab: restoration first",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/number-of-implants-placed-for-complete-arch-fixed-prostheses/1701",
+    "mins": 1.07,
+    "focus": "Five narrated decision and verification scenes; schematic training, not a surgical demonstration. Plan how to verify the transfer record, passive fit, occlusion and hygiene access. Full-arch treatment requires coordinated surgical and restorative expertise and supervised training.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Plan how to verify the transfer record, passive fit, occlusion and hygiene access. Full-arch treatment requires coordinated surgical and restorative expertise and supervised training.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain each decision, identify a stop criterion, and demonstrate the relevant checks on a training model with your mentor.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:12,817\nقارن الحل الثابت والمتحرك لفك افتراضي عديم الأسنان. قيّم\nالمسافة التركيبية ودعم الشفة وإمكانية التنظيف وتفضيل\nالمريض وعبء المتابعة.\n\n2\n00:00:12,917 --> 00:00:24,984\nاربط مواضع الزرعات المحتملة بالتركيبة المخططة والتشريح.\nراع توزيع الدعم والامتداد الحر، وليس العدد الإجمالي\nللزرعات فقط.\n\n3\n00:00:25,084 --> 00:00:38,338\nحدد بلاتفورم الزرعات ومكونات المالتي يونت عند الحاجة\nومسار العمل مع المعمل. تحقق من توافق كل مكون رقمي ومادي\nمع النظام المختار.\n\n4\n00:00:38,438 --> 00:00:49,838\nيتطلب التحميل الفوري للفك الكامل تقييم الثبات والتركيبة\nبحسب الحالة. لا تفترض أن عددًا معينًا من الزرعات يضمن\nصلاحية التحميل.\n\n5\n00:00:49,938 --> 00:01:03,870\nخطط للتحقق من سجل النقل والملاءمة دون إجهاد والإطباق\nوإمكانية التنظيف. يتطلب علاج الفك الكامل خبرات جراحية\nوتركيبية منسقة وتدريبًا تحت الإشراف.\n",
+      "en": "1\n00:00:00,000 --> 00:00:12,817\nCompare fixed and removable solutions for a fictional\nedentulous arch. Assess restorative space, lip support,\ncleaning access, patient preference and maintenance\nburden.\n\n2\n00:00:12,917 --> 00:00:24,984\nMap possible implant positions to the planned\nprosthesis and anatomy. Consider the distribution of\nsupport and cantilever, not just the total number of\nimplants.\n\n3\n00:00:25,084 --> 00:00:38,338\nIdentify the implant platform, multi-unit components if\nindicated, and the laboratory workflow. Ensure that\nevery digital and physical component matches the\nselected system.\n\n4\n00:00:38,438 --> 00:00:49,838\nImmediate full-arch loading requires a case-specific\nstability and prosthetic assessment. Do not assume that\na particular number of implants guarantees eligibility.\n\n5\n00:00:49,938 --> 00:01:03,870\nPlan how to verify the transfer record, passive fit,\nocclusion and hygiene access. Full-arch treatment\nrequires coordinated surgical and restorative expertise\nand supervised training.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "Compare fixed and removable solutions for a fictional edentulous arch. Assess restorative space, lip support, cleaning access, patient preference and maintenance burden.",
+        "Map possible implant positions to the planned prosthesis and anatomy. Consider the distribution of support and cantilever, not just the total number of implants.",
+        "Identify the implant platform, multi-unit components if indicated, and the laboratory workflow. Ensure that every digital and physical component matches the selected system.",
+        "Immediate full-arch loading requires a case-specific stability and prosthetic assessment. Do not assume that a particular number of implants guarantees eligibility.",
+        "Plan how to verify the transfer record, passive fit, occlusion and hygiene access. Full-arch treatment requires coordinated surgical and restorative expertise and supervised training."
+      ],
+      "review": "What is the final training deliverable? Plan how to verify the transfer record, passive fit, occlusion and hygiene access. Full-arch treatment requires coordinated surgical and restorative expertise and supervised training.",
+      "timeline": null,
+      "reference": {
+        "name": "ITI consensus / learning module or EFP clinical guideline",
+        "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/number-of-implants-placed-for-complete-arch-fixed-prostheses/1701"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/69.mp4",
+    "original_simulation": true,
+    "duration_seconds": 63.99254,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 63870,
+      "duration_seconds": 63.99254,
+      "sha256_ar": "f4971cabc3f6e265652ef89f581a55508ffc4ad30328010c832fd876be3a1f04",
+      "sha256_en": "124f20455022f2d9ab820486b6fe6b14f73cae172bbe8965d08ae6e18d3694f8"
+    },
+    "workflow": "fullarch"
+  },
+  {
+    "id": 70,
+    "group": 5,
+    "ar": "Maintenance Lab: triage and differential",
+    "en": "Maintenance Lab: triage and differential",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://www.efp.org/education/continuing-education/clinical-guidelines/guideline-on-treatment-of-peri-implant-diseases/",
+    "mins": 1.09,
+    "focus": "Five narrated decision and verification scenes; schematic training, not a surgical demonstration. Evaluate plaque control, periodontal history, smoking, prosthesis cleanability and previous disease. Set individual supportive care intervals and refer complex disease for appropriate management.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Evaluate plaque control, periodontal history, smoking, prosthesis cleanability and previous disease. Set individual supportive care intervals and refer complex disease for appropriate management.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain each decision, identify a stop criterion, and demonstrate the relevant checks on a training model with your mentor.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:12,150\nاستخدم سجل خط الأساس عند التركيب لمقارنة نتائج السبر وصحة\nالأنسجة ومستويات العظم مع الوقت. غالبًا لا تكفي ملاحظة\nمنفردة دون سياق.\n\n2\n00:00:12,250 --> 00:00:24,603\nالنزف عند السبر برفق يشير إلى التهاب. قيّم وجود فقد عظمي\nداعم متزايد والصورة الإكلينيكية الكاملة قبل تشخيص التهاب\nما حول الزرعة.\n\n3\n00:00:24,703 --> 00:00:35,224\nميّز بين ارتخاء التركيبة أو المسمار وحركة جسم الزرعة\nنفسه. لا تحاول شد مكون غير محدد دون تحقق.\n\n4\n00:00:35,324 --> 00:00:50,057\nتغير الإحساس الجديد أو النزف غير المسيطر عليه أو العدوى\nسريعة الانتشار أو أعراض مجرى الهواء تستدعي تقييمًا سريعًا\nوتصعيدًا مناسبًا للطوارئ. لا تعتمد على قائمة تعليمية\nوحدها.\n\n5\n00:00:50,157 --> 00:01:05,224\nقيّم التحكم في البلاك وتاريخ دواعم السن والتدخين وإمكانية\nتنظيف التركيبة والمرض السابق. حدد فترات متابعة فردية وأحل\nالمرض المعقد للتدبير المناسب.\n",
+      "en": "1\n00:00:00,000 --> 00:00:12,150\nUse the restorative baseline record to compare probing\nfindings, tissue health and bone levels over time. A\nsingle observation without context is often\ninsufficient.\n\n2\n00:00:12,250 --> 00:00:24,603\nBleeding on gentle probing suggests inflammation.\nAssess whether there is progressive supporting bone\nloss and evaluate the full clinical picture before\ndiagnosing peri-implantitis.\n\n3\n00:00:24,703 --> 00:00:35,224\nDistinguish a loose restoration or screw from movement\nof the implant fixture itself. Do not attempt blind\ntightening of an unidentified component.\n\n4\n00:00:35,324 --> 00:00:50,057\nNew altered sensation, uncontrolled bleeding, rapidly\nspreading infection or airway symptoms require prompt\nassessment and appropriate emergency escalation. Do not\nrely on an educational checklist alone.\n\n5\n00:00:50,157 --> 00:01:05,224\nEvaluate plaque control, periodontal history, smoking,\nprosthesis cleanability and previous disease. Set\nindividual supportive care intervals and refer complex\ndisease for appropriate management.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "Use the restorative baseline record to compare probing findings, tissue health and bone levels over time. A single observation without context is often insufficient.",
+        "Bleeding on gentle probing suggests inflammation. Assess whether there is progressive supporting bone loss and evaluate the full clinical picture before diagnosing peri-implantitis.",
+        "Distinguish a loose restoration or screw from movement of the implant fixture itself. Do not attempt blind tightening of an unidentified component.",
+        "New altered sensation, uncontrolled bleeding, rapidly spreading infection or airway symptoms require prompt assessment and appropriate emergency escalation. Do not rely on an educational checklist alone.",
+        "Evaluate plaque control, periodontal history, smoking, prosthesis cleanability and previous disease. Set individual supportive care intervals and refer complex disease for appropriate management."
+      ],
+      "review": "What is the final training deliverable? Evaluate plaque control, periodontal history, smoking, prosthesis cleanability and previous disease. Set individual supportive care intervals and refer complex disease for appropriate management.",
+      "timeline": null,
+      "reference": {
+        "name": "ITI consensus / learning module or EFP clinical guideline",
+        "url": "https://www.efp.org/education/continuing-education/clinical-guidelines/guideline-on-treatment-of-peri-implant-diseases/"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/70.mp4",
+    "original_simulation": true,
+    "duration_seconds": 65.347006,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 65224,
+      "duration_seconds": 65.347006,
+      "sha256_ar": "9943fefda70e26a5a516db25a9d557c49b1284a269c64031e28ddaffb5280d60",
+      "sha256_en": "998278e0b46865984c20ec615e4b0a2f83f2a3aec1e488b942b1d9d708aaeb4b"
+    },
+    "workflow": "maintenance"
+  }
+]

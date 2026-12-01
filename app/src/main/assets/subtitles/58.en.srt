@@ -1,0 +1,34 @@
+1
+00:00:00,000 --> 00:00:11,900
+Confirm that the implant is clinically cleared for
+restoration. Record the implant system, platform,
+impression level and compatible scan body before
+scanning.
+
+2
+00:00:12,000 --> 00:00:23,817
+Use the scanner specific workflow to capture peri
+implant tissues and adjacent teeth. Plan how to
+preserve the emergence profile before manipulating the
+healing component.
+
+3
+00:00:23,917 --> 00:00:37,567
+The digital library assumes correct seating. Check for
+tissue interference, component compatibility and
+complete seating by appropriate clinical or
+radiographic verification when indicated.
+
+4
+00:00:37,667 --> 00:00:51,013
+Capture the scan body geometry and adjacent landmarks.
+Inspect the scan for missing surfaces and tracking
+errors. Capture the opposing arch and bite with the
+device protocol.
+
+5
+00:00:51,113 --> 00:01:04,263
+Send the relevant scans and exact component
+information. Ask the laboratory to confirm library
+matching. Compare the resulting restoration position
+with the original training model.

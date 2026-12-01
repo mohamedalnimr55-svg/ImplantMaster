@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "lesson": 4,
+    "title": "First clinical case",
+    "scenario": "A missing mandibular molar in a healed site; the patient is medically stable. Only panoramic imaging is available.",
+    "question": "What should happen before selecting implant dimensions?",
+    "options": [
+      "Select dimensions from the panoramic image alone",
+      "Complete clinical assessment, restorative planning and appropriate imaging to evaluate anatomy and canal relationship",
+      "Choose the largest available diameter"
+    ],
+    "correct": 1,
+    "explanation": "Start with the planned crown, evaluate space, axis, bone and anatomical structures, then obtain mentor review.",
+    "reference": "https://doi.org/10.1007/978-981-15-1346-6_18"
+  },
+  {
+    "id": 2,
+    "lesson": 33,
+    "title": "System selection",
+    "scenario": "Two training implants from different systems have the same outer diameter.",
+    "question": "Are their restorative components interchangeable?",
+    "options": [
+      "Yes, if diameter matches",
+      "Yes, if the screw enters",
+      "Do not assume compatibility; verify connection, platform and manufacturer documentation"
+    ],
+    "correct": 2,
+    "explanation": "Fixture diameter alone does not determine connection size. Document part numbers and approved compatibility.",
+    "reference": "https://doi.org/10.1007/978-981-15-1346-6_18"
+  },
+  {
+    "id": 3,
+    "lesson": 7,
+    "title": "Different surgical kits",
+    "scenario": "Two manufacturers offer drills with similar dimensions on a model.",
+    "question": "Which reference governs the sequence?",
+    "options": [
+      "The selected implant and kit IFU for size and bone conditions",
+      "Any sequence that reaches the same diameter",
+      "A fixed speed for all systems"
+    ],
+    "correct": 0,
+    "explanation": "Sequence, depth conventions and settings are system-specific. Do not transfer another kit's protocol.",
+    "reference": "https://doi.org/10.1007/978-981-15-1346-6_18"
+  },
+  {
+    "id": 4,
+    "lesson": 35,
+    "title": "Stability and loading",
+    "scenario": "After hypothetical placement, primary stability is uncertain, and the patient requests an immediate crown.",
+    "question": "What is the appropriate decision?",
+    "options": [
+      "Load immediately because the patient requests it",
+      "Defer loading and reassess with the mentor; choose a plan appropriate to stability and conditions",
+      "Increase torque arbitrarily"
+    ],
+    "correct": 1,
+    "explanation": "Primary stability is one factor in loading decisions, not an isolated number. Patient preference does not justify unsafe loading.",
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/implant-placement-and-loading-protocols/1802"
+  },
+  {
+    "id": 5,
+    "lesson": 14,
+    "title": "Scan-body compatibility",
+    "scenario": "The lab needs a scan. The scan body has no clear identifier and the library is from another system.",
+    "question": "What should you do?",
+    "options": [
+      "Send the scan unchanged",
+      "Choose the closest-looking library",
+      "Verify identity, compatibility and seating before scanning and sending the case"
+    ],
+    "correct": 2,
+    "explanation": "Shape alone is insufficient. Document system, platform, component, library and impression level.",
+    "reference": "https://network.iti.org/academy/consensus-database/consensus-statement/-/consensus/accuracy-of-different-dental-impression-techniques-for-implant-supported-dental-prostheses/1818"
+  },
+  {
+    "id": 6,
+    "lesson": 36,
+    "title": "Ti-base selection",
+    "scenario": "A single implant crown has several Ti-base options.",
+    "question": "How should the component be selected?",
+    "options": [
+      "Approved compatibility, indication, available space, design and bonding protocol",
+      "The cheapest similar-looking component",
+      "The tallest part in every case"
+    ],
+    "correct": 0,
+    "explanation": "Selection depends on the system and restoration. Review component and material instructions with the lab.",
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/clinical-performance-of-single-implant-prostheses-restored-using-titanium-base-abutments/2102"
+  },
+  {
+    "id": 7,
+    "lesson": 37,
+    "title": "Crown delivery",
+    "scenario": "On a model, the crown does not seat fully and resistance is felt while tightening.",
+    "question": "What is the appropriate action?",
+    "options": [
+      "Increase torque to force seating",
+      "Stop and assess fit, compatibility and the reason for incomplete seating",
+      "Seal the screw access"
+    ],
+    "correct": 1,
+    "explanation": "A screw must not be used to force an ill-fitting restoration into place. Discuss fit assessment with the lab and mentor.",
+    "reference": "https://blog.iti.org/clinical-insights/accuracy-photogrammetry-full-arch-implant-position/"
+  },
+  {
+    "id": 8,
+    "lesson": 20,
+    "title": "Anterior immediate implant",
+    "scenario": "An anterior tooth needs extraction, the facial wall is questionable, and the patient wants an immediate fixed tooth.",
+    "question": "Should placement and loading be committed to before assessment?",
+    "options": [
+      "Yes, if an implant is available",
+      "Yes, if the patient consents",
+      "No; assess suitability and aesthetic risk, and prepare alternatives"
+    ],
+    "correct": 2,
+    "explanation": "Immediate placement and loading are distinct decisions. Complex anterior cases need advanced expertise and a fallback plan.",
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/selection-criteria-for-immediate-implant-placement-and-immediate-loading-for-single-tooth-replacement-in-the-maxillary-esthetic-zone/2305"
+  },
+  {
+    "id": 9,
+    "lesson": 22,
+    "title": "Simultaneous or staged GBR",
+    "scenario": "A hypothetical horizontal defect makes correct restorative position and stability difficult.",
+    "question": "Which decision aligns with planning?",
+    "options": [
+      "Discuss staged augmentation with a mentor rather than compromise implant position",
+      "Place the implant off the crown axis",
+      "Fill any defect without assessment"
+    ],
+    "correct": 0,
+    "explanation": "The choice depends on correct positioning, stability, tissues and closure feasibility.",
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/horizontal-ridge-augmentation-in-the-anterior-maxilla/1215"
+  },
+  {
+    "id": 10,
+    "lesson": 26,
+    "title": "Sinus elevation",
+    "scenario": "In a posterior maxillary site, predictable primary stability is uncertain with the residual bone.",
+    "question": "Is simultaneous placement mandatory?",
+    "options": [
+      "Always",
+      "No; staging or alternatives may be more appropriate after specialist assessment",
+      "Residual height alone determines the decision"
+    ],
+    "correct": 1,
+    "explanation": "Assess sinus health, anatomy, bone and stability before choosing the approach and timing.",
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/bone-augmentation-procedures-in-extended-alveolar-ridge-defects/1211/"
+  },
+  {
+    "id": 11,
+    "lesson": 29,
+    "title": "Full-arch planning",
+    "scenario": "A patient wants a fixed full-arch restoration. Restorative space and distribution have not yet been assessed.",
+    "question": "How should implant count be selected?",
+    "options": [
+      "Four for every case",
+      "Six for every case",
+      "By a comprehensive restorative plan, anatomy, distribution, risks and alternatives"
+    ],
+    "correct": 2,
+    "explanation": "Diagnosis comes before the technique name. Evaluate space, cleanability, support and risk with a qualified team.",
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/number-of-implants-placed-for-complete-arch-fixed-prostheses/1701"
+  },
+  {
+    "id": 12,
+    "lesson": 32,
+    "title": "Peri-implant bleeding",
+    "scenario": "Follow-up shows recurrent bleeding and increased probing depths compared with baseline.",
+    "question": "What is the appropriate assessment?",
+    "options": [
+      "Clinical examination, comparison with baseline and indicated imaging to assess bone levels",
+      "Treat every bleeding site as implant failure",
+      "Use probing depth alone without baseline records"
+    ],
+    "correct": 0,
+    "explanation": "Clinical signs and changes in bone and tissue findings guide diagnosis. Provide appropriate supportive care.",
+    "reference": "https://doi.org/10.1111/jcpe.13823"
+  }
+]

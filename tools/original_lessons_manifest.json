@@ -1,0 +1,210 @@
+[
+  {
+    "id": 56,
+    "group": 0,
+    "ar": "Planning Lab: healed posterior site",
+    "en": "Planning Lab: healed posterior site",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/accuracy-of-static-computer-aided-implant-surgery/1820",
+    "mins": 1.06,
+    "focus": "Five narrated schematic training scenes. Select candidate dimensions from the actual manufacturer library. Account for imaging uncertainty and safety margins. Export the plan and alternatives for supervisor review before surgery.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Select candidate dimensions from the actual manufacturer library. Account for imaging uncertainty and safety margins. Export the plan and alternatives for supervisor review before surgery.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain the decisions and complete the model exercise with supervisor review.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:11,845\nفي موقع الضرس السفلي الملتئم الافتراضي، حدد الكراون\nأولًا. افحص المسافة التركيبية والأسنان المقابلة والبدائل\nقبل اختيار الزرعة.\n\n2\n00:00:11,945 --> 00:00:24,012\nراجع التاريخ المرضي واستقرار دواعم السن والنظافة\nوالتدخين. وجود فراغ يبدو بسيطًا لا يعني تلقائيًا أن\nالمريض مناسب للزراعة.\n\n3\n00:00:24,112 --> 00:00:35,877\nحدد حدود العظم وقناة الفك السفلي والسطح اللساني. قيّم\nالأشعة الفعلية في عدة مستويات؛ هذا الرسم ليس أشعة لمريض.\n\n4\n00:00:35,977 --> 00:00:48,986\nقارن محور الكراون المقترح بالعظم والتشريح المتاحين. لو\nتعارض الموضع مع التشريح، عدل خطة العلاج بدل قبول مسار غير\nآمن.\n\n5\n00:00:49,086 --> 00:01:03,356\nاختر المقاسات المقترحة من مكتبة الشركة الفعلية. راع عدم\nيقين الأشعة وهوامش الأمان. صدّر الخطة والبدائل لمراجعة\nالمشرف قبل الجراحة.\n",
+      "en": "1\n00:00:00,000 --> 00:00:11,845\nIn this fictional healed lower molar site, define the\nproposed crown first. Check the restorative space,\nopposing teeth and alternatives before selecting the\nimplant.\n\n2\n00:00:11,945 --> 00:00:24,012\nReview medical history, periodontal stability, hygiene\nand smoking. A straightforward looking gap does not\nautomatically make the patient suitable for implant\ntreatment.\n\n3\n00:00:24,112 --> 00:00:35,877\nIdentify the bone envelope, mandibular canal and\nlingual contour. Evaluate the actual scan in multiple\nplanes; this schematic is not a patient scan.\n\n4\n00:00:35,977 --> 00:00:48,986\nCompare the planned crown axis with the available bone\nand anatomy. If the intended position conflicts with\nanatomy, revise the treatment plan rather than\naccepting an unsafe trajectory.\n\n5\n00:00:49,086 --> 00:01:03,356\nSelect candidate dimensions from the actual\nmanufacturer library. Account for imaging uncertainty\nand safety margins. Export the plan and alternatives\nfor supervisor review before surgery.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "In this fictional healed lower molar site, define the proposed crown first. Check the restorative space, opposing teeth and alternatives before selecting the implant.",
+        "Review medical history, periodontal stability, hygiene and smoking. A straightforward looking gap does not automatically make the patient suitable for implant treatment.",
+        "Identify the bone envelope, mandibular canal and lingual contour. Evaluate the actual scan in multiple planes; this schematic is not a patient scan.",
+        "Compare the planned crown axis with the available bone and anatomy. If the intended position conflicts with anatomy, revise the treatment plan rather than accepting an unsafe trajectory.",
+        "Select candidate dimensions from the actual manufacturer library. Account for imaging uncertainty and safety margins. Export the plan and alternatives for supervisor review before surgery."
+      ],
+      "review": "What is the final training deliverable? Select candidate dimensions from the actual manufacturer library. Account for imaging uncertainty and safety margins. Export the plan and alternatives for supervisor review before surgery.",
+      "timeline": null,
+      "reference": {
+        "name": "Scientific / university reference",
+        "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/accuracy-of-static-computer-aided-implant-surgery/1820"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/56.mp4",
+    "original_simulation": true,
+    "duration_seconds": 63.478912,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 63356,
+      "duration_seconds": 63.478912,
+      "sha256_ar": "cc2940b3173d19770acdb49356a8ae959a044527fd16254a5c4d2eb6d5a47eb1",
+      "sha256_en": "7b532320541a9749ce11951f6e836e2f74944436ba47651ebc2f66daf7f0b1e8"
+    },
+    "workflow": "planning"
+  },
+  {
+    "id": 57,
+    "group": 2,
+    "ar": "Restorative Lab: identify components",
+    "en": "Restorative Lab: identify components",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://dpes.dentistry.utoronto.ca/dpes-old/node/760.html",
+    "mins": 1.0,
+    "focus": "Five narrated schematic training scenes. On a training model, sort each component by its purpose. Create a laboratory prescription listing the part identifiers and verify them with manufacturer instructions and your mentor.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "On a training model, sort each component by its purpose. Create a laboratory prescription listing the part identifiers and verify them with manufacturer instructions and your mentor.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain the decisions and complete the model exercise with supervisor review.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:10,733\nالزرعة داخل العظم. نوع الاتصال والبلاتفورم، وليس القطر\nالخارجي وحده، يحددان المكونات التركيبية المتوافقة.\n\n2\n00:00:10,833 --> 00:00:21,150\nيغلق الكوفر سكرو الاتصال أثناء الالتئام المدفون. ويبرز\nالهيلنج أباتمنت عبر المخاطية عندما يسمح بروتوكول الالتئام\nالمختار بذلك.\n\n3\n00:00:21,250 --> 00:00:32,424\nالاسكان بودي مرجع موضعي للنقل الرقمي وليس الدعامة\nالنهائية. تأكد من القطعة المعتمدة المحددة والمكتبة\nالرقمية المطابقة.\n\n4\n00:00:32,524 --> 00:00:46,507\nقارن التثبيت بالمسمار والتثبيت بالإسمنت. قيّم الوصول\nوالبزوغ وقابلية الفك والتحكم في الإسمنت. استخدم سجل\nالزرعة للتأكد من المسمار والمفك المعتمدين.\n\n5\n00:00:46,607 --> 00:00:59,924\nعلى موديل تدريبي، صنف كل قطعة حسب وظيفتها. اكتب طلب\nالمعمل بمعرفات القطع وتحقق منها باستخدام تعليمات الشركة\nومع مشرفك.\n",
+      "en": "1\n00:00:00,000 --> 00:00:10,733\nThe fixture lies in the bone. Its connection and\nplatform, rather than its outside diameter alone,\ndetermine compatible restorative components.\n\n2\n00:00:10,833 --> 00:00:21,150\nA cover screw seals the connection for submerged\nhealing. A healing abutment projects through the mucosa\nwhen the selected healing protocol permits it.\n\n3\n00:00:21,250 --> 00:00:32,424\nThe scan body is a positional reference for digital\ntransfer, not the definitive abutment. Confirm the\nexact approved part and matching digital library.\n\n4\n00:00:32,524 --> 00:00:46,507\nCompare screw retention and cement retention. Assess\naccess, emergence, retrievability and cement control.\nUse the implant record to verify the exact approved\nscrew and driver.\n\n5\n00:00:46,607 --> 00:00:59,924\nOn a training model, sort each component by its\npurpose. Create a laboratory prescription listing the\npart identifiers and verify them with manufacturer\ninstructions and your mentor.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "The fixture lies in the bone. Its connection and platform, rather than its outside diameter alone, determine compatible restorative components.",
+        "A cover screw seals the connection for submerged healing. A healing abutment projects through the mucosa when the selected healing protocol permits it.",
+        "The scan body is a positional reference for digital transfer, not the definitive abutment. Confirm the exact approved part and matching digital library.",
+        "Compare screw retention and cement retention. Assess access, emergence, retrievability and cement control. Use the implant record to verify the exact approved screw and driver.",
+        "On a training model, sort each component by its purpose. Create a laboratory prescription listing the part identifiers and verify them with manufacturer instructions and your mentor."
+      ],
+      "review": "What is the final training deliverable? On a training model, sort each component by its purpose. Create a laboratory prescription listing the part identifiers and verify them with manufacturer instructions and your mentor.",
+      "timeline": null,
+      "reference": {
+        "name": "Scientific / university reference",
+        "url": "https://dpes.dentistry.utoronto.ca/dpes-old/node/760.html"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/57.mp4",
+    "original_simulation": true,
+    "duration_seconds": 60.047038,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 59924,
+      "duration_seconds": 60.047038,
+      "sha256_ar": "d9ed8d261acab4293eabe73c95ec631d673bd85bfc35cbe2c5d126380dedef94",
+      "sha256_en": "c991309f8fa61ed22f823601f14ed12581fc8da1df079cbd66df3fd1a36e43bf"
+    },
+    "workflow": "abutment"
+  },
+  {
+    "id": 58,
+    "group": 2,
+    "ar": "Digital Lab: scan body to laboratory",
+    "en": "Digital Lab: scan body to laboratory",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/accuracy-of-different-dental-impression-techniques-for-implant-supported-dental-prostheses/1818",
+    "mins": 1.07,
+    "focus": "Five narrated schematic training scenes. Send the relevant scans and exact component information. Ask the laboratory to confirm library matching. Compare the resulting restoration position with the original training model.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Send the relevant scans and exact component information. Ask the laboratory to confirm library matching. Compare the resulting restoration position with the original training model.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain the decisions and complete the model exercise with supervisor review.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:11,900\nتأكد من جاهزية الزرعة إكلينيكيًا للتركيب. سجل النظام\nوالبلاتفورم ومستوى الطبعة والاسكان بودي المتوافق قبل\nالسكان.\n\n2\n00:00:12,000 --> 00:00:23,817\nاتبع مسار السكانر المحدد لتسجيل الأنسجة حول الزرعة\nوالأسنان المجاورة. خطط للحفاظ على شكل البزوغ قبل التعامل\nمع مكون الالتئام.\n\n3\n00:00:23,917 --> 00:00:37,567\nتفترض المكتبة الرقمية الجلوس الصحيح. تحقق من تداخل\nالأنسجة والتوافق والجلوس الكامل بالفحص الإكلينيكي أو\nالأشعة عند الحاجة.\n\n4\n00:00:37,667 --> 00:00:51,013\nسجل شكل الاسكان بودي والعلامات المجاورة. افحص السكان لنقص\nالأسطح وأخطاء التتبع. سجل القوس المقابل والعضة وفق\nبروتوكول الجهاز.\n\n5\n00:00:51,113 --> 00:01:04,263\nأرسل السكانات المطلوبة ومعلومات المكون الدقيقة. اطلب من\nالمعمل تأكيد مطابقة المكتبة. قارن موضع التركيبة الناتجة\nبالموديل التدريبي الأصلي.\n",
+      "en": "1\n00:00:00,000 --> 00:00:11,900\nConfirm that the implant is clinically cleared for\nrestoration. Record the implant system, platform,\nimpression level and compatible scan body before\nscanning.\n\n2\n00:00:12,000 --> 00:00:23,817\nUse the scanner specific workflow to capture peri\nimplant tissues and adjacent teeth. Plan how to\npreserve the emergence profile before manipulating the\nhealing component.\n\n3\n00:00:23,917 --> 00:00:37,567\nThe digital library assumes correct seating. Check for\ntissue interference, component compatibility and\ncomplete seating by appropriate clinical or\nradiographic verification when indicated.\n\n4\n00:00:37,667 --> 00:00:51,013\nCapture the scan body geometry and adjacent landmarks.\nInspect the scan for missing surfaces and tracking\nerrors. Capture the opposing arch and bite with the\ndevice protocol.\n\n5\n00:00:51,113 --> 00:01:04,263\nSend the relevant scans and exact component\ninformation. Ask the laboratory to confirm library\nmatching. Compare the resulting restoration position\nwith the original training model.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "Confirm that the implant is clinically cleared for restoration. Record the implant system, platform, impression level and compatible scan body before scanning.",
+        "Use the scanner specific workflow to capture peri implant tissues and adjacent teeth. Plan how to preserve the emergence profile before manipulating the healing component.",
+        "The digital library assumes correct seating. Check for tissue interference, component compatibility and complete seating by appropriate clinical or radiographic verification when indicated.",
+        "Capture the scan body geometry and adjacent landmarks. Inspect the scan for missing surfaces and tracking errors. Capture the opposing arch and bite with the device protocol.",
+        "Send the relevant scans and exact component information. Ask the laboratory to confirm library matching. Compare the resulting restoration position with the original training model."
+      ],
+      "review": "What is the final training deliverable? Send the relevant scans and exact component information. Ask the laboratory to confirm library matching. Compare the resulting restoration position with the original training model.",
+      "timeline": null,
+      "reference": {
+        "name": "Scientific / university reference",
+        "url": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/accuracy-of-different-dental-impression-techniques-for-implant-supported-dental-prostheses/1818"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/58.mp4",
+    "original_simulation": true,
+    "duration_seconds": 64.385743,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 64263,
+      "duration_seconds": 64.385743,
+      "sha256_ar": "dd2043e093799ae014814cba2aef2bdf6bcd491535da1379d40401812a1758f0",
+      "sha256_en": "487d627acf323f3fd9a36844f8385d3931df7a51c8fd035a990deb6cbbf723c7"
+    },
+    "workflow": "scan"
+  },
+  {
+    "id": 59,
+    "group": 4,
+    "ar": "GBR Lab: simultaneous or staged",
+    "en": "GBR Lab: simultaneous or staged",
+    "source": "Implant Master · Original model simulation",
+    "url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/principles-of-staged-bone-augmentation/8501",
+    "mins": 1.03,
+    "focus": "Five narrated schematic training scenes. Select graft and barrier based on the defect, approved indications and tissue management. If the case exceeds your competence, obtain specialist help before attempting surgery.",
+    "access": "Offline original simulation; synthetic English voice; authored bilingual scene captions. Not clinical footage.",
+    "video": null,
+    "chapters": [],
+    "caption": "bundled_bilingual_draft",
+    "kind": "video",
+    "exercise": "Select graft and barrier based on the defect, approved indications and tissue management. If the case exceeds your competence, obtain specialist help before attempting surgery.",
+    "pitfall": "Simulated diagrams are not patient scans, clinical footage or manufacturer-specific instructions.",
+    "mastery": "Explain the decisions and complete the model exercise with supervisor review.",
+    "bundled_srt": {
+      "ar": "1\n00:00:00,000 --> 00:00:10,690\nقارن المقاطع العرضية الافتراضية. النقص الوجهي البسيط\nيختلف عن عيب أكبر يمنع وضع الزرعة وفق الخطة التركيبية.\n\n2\n00:00:10,790 --> 00:00:23,523\nقيّم دعم العظم الأصلي وشكل العيب وحالة الأنسجة والتركيبة\nالمقترحة. حدد هل يمكن تحقيق موضع زرعة صحيح وثبات مناسب.\n\n3\n00:00:23,623 --> 00:00:35,023\nيمكن التفكير في زيادة العظم بالتزامن مع الزراعة عندما\nيمكن تثبيت زرعة في موضع صحيح داخل العظم الأصلي وتكون\nإدارة العيب والأنسجة مناسبة.\n\n4\n00:00:35,123 --> 00:00:48,558\nعندما يمنع العيب الموضع الصحيح أو الثبات المناسب، فكر في\nزيادة العظم على مراحل أو البدائل. كمية الجرافت لا تعوض\nالموضع غير المناسب للزرعة.\n\n5\n00:00:48,658 --> 00:01:01,975\nاختر الجرافت والممبرين حسب العيب ودواعي الاستخدام\nالمعتمدة وإدارة الأنسجة. إذا تجاوزت الحالة مهارتك، اطلب\nمساعدة متخصص قبل محاولة الجراحة.\n",
+      "en": "1\n00:00:00,000 --> 00:00:10,690\nCompare these fictional cross sections. A modest facial\ndeficiency differs from a larger defect that prevents\nrestoration driven implant positioning.\n\n2\n00:00:10,790 --> 00:00:23,523\nEvaluate native bone support, defect shape, tissue\nconditions and the planned restoration. Determine\nwhether correct implant position and suitable stability\nare achievable.\n\n3\n00:00:23,623 --> 00:00:35,023\nSimultaneous augmentation may be considered when a\ncorrectly positioned implant can be stabilized in\nnative bone and the defect and soft tissue management\nare suitable.\n\n4\n00:00:35,123 --> 00:00:48,558\nWhen the defect prevents correct positioning or\nadequate stability, consider staged augmentation or\nalternatives. Graft volume cannot compensate for an\nunsuitable implant position.\n\n5\n00:00:48,658 --> 00:01:01,975\nSelect graft and barrier based on the defect, approved\nindications and tissue management. If the case exceeds\nyour competence, obtain specialist help before\nattempting surgery.\n"
+    },
+    "srt_status": "full_bilingual_draft",
+    "clinical_notes": {
+      "basis": "original_script",
+      "takeaways": [
+        "Compare these fictional cross sections. A modest facial deficiency differs from a larger defect that prevents restoration driven implant positioning.",
+        "Evaluate native bone support, defect shape, tissue conditions and the planned restoration. Determine whether correct implant position and suitable stability are achievable.",
+        "Simultaneous augmentation may be considered when a correctly positioned implant can be stabilized in native bone and the defect and soft tissue management are suitable.",
+        "When the defect prevents correct positioning or adequate stability, consider staged augmentation or alternatives. Graft volume cannot compensate for an unsuitable implant position.",
+        "Select graft and barrier based on the defect, approved indications and tissue management. If the case exceeds your competence, obtain specialist help before attempting surgery."
+      ],
+      "review": "What is the final training deliverable? Select graft and barrier based on the defect, approved indications and tissue management. If the case exceeds your competence, obtain specialist help before attempting surgery.",
+      "timeline": null,
+      "reference": {
+        "name": "Scientific / university reference",
+        "url": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/principles-of-staged-bone-augmentation/8501"
+      }
+    },
+    "media_url": "https://appassets.androidplatform.net/assets/lessons/59.mp4",
+    "original_simulation": true,
+    "duration_seconds": 62.098064,
+    "subtitle_pack": {
+      "provenance": "Original authored simulation; synthetic English audio; authored Arabic translation with scene-level synchronization",
+      "independent_audio_review": false,
+      "cues": 5,
+      "last_cue_ms": 61975,
+      "duration_seconds": 62.098064,
+      "sha256_ar": "62ed4c93ee245f0533d6ae5581b0b9415c3d9b6494843ac89480c0f573ec657d",
+      "sha256_en": "7900b82e3ae35b7528aee802f3971306c54456136c635d9032e6a61475a6e7a1"
+    },
+    "workflow": "gbr"
+  }
+]

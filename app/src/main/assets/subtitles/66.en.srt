@@ -1,0 +1,33 @@
+1
+00:00:00,000 --> 00:00:12,317
+Placement timing describes when the implant is inserted
+relative to extraction. Loading timing describes when
+the prosthesis is functionally loaded. These are
+separate decisions.
+
+2
+00:00:12,417 --> 00:00:25,150
+Insertion torque reflects rotational resistance during
+placement. Resonance frequency analysis measures
+another aspect of stability. Neither is a stand-alone
+guarantee of integration.
+
+3
+00:00:25,250 --> 00:00:37,405
+Submerged and transmucosal healing are different
+strategies. Consider stability, tissue conditions,
+augmentation and the implant system before choosing
+with your supervisor.
+
+4
+00:00:37,505 --> 00:00:48,822
+A promised same-day tooth must not override the
+clinical criteria. If the loading criteria are not met,
+revise the temporary restoration and loading plan.
+
+5
+00:00:48,922 --> 00:01:01,581
+Before definitive restoration, review healing,
+symptoms, tissue health, component compatibility and
+the original plan. Document the reason for proceeding
+or delaying.

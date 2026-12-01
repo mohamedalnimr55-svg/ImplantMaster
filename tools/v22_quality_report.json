@@ -1,0 +1,24 @@
+{
+  "chapter_markers": 15,
+  "corrected_english_cues": [
+    180,
+    233
+  ],
+  "unresolved_audio_comparisons": [
+    69,
+    220,
+    221
+  ],
+  "unchanged_cue_boundaries": 235,
+  "validated_bilingual_pairs": 5,
+  "entries": 63,
+  "external_video_entries": 58,
+  "original_simulations": 4,
+  "reading_entries": 1,
+  "external_bilingual_draft_pairs": 1,
+  "original_bilingual_pairs": 4,
+  "independently_audio_verified_external_pairs": 0,
+  "publisher": "https://bcdis.co.uk/education/dental-implants-for-general-dentists/",
+  "apk_built": false,
+  "independent_audio_review": false
+}

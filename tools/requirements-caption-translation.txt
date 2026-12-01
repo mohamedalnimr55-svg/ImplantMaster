@@ -1,0 +1,4 @@
+# No Whisper/ASR package required. Model weights must be accessible separately.
+transformers>=4.46,<5
+sentencepiece>=0.2,<1
+torch>=2.4,<3

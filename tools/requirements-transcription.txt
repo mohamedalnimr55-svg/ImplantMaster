@@ -1,0 +1,5 @@
+# Optional developer-side models; not needed by Android or app users.
+faster-whisper>=1.1,<2
+transformers>=4.46,<5
+sentencepiece>=0.2,<1
+torch>=2.4,<3

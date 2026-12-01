@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:15,000
+Chapter: Introduction
+
+2
+00:00:15,000 --> 00:00:34,000
+Chapter: Path of insertion
+
+3
+00:00:34,000 --> 00:00:53,000
+Chapter: Enameloplasty in this case
+
+4
+00:00:53,000 --> 00:01:30,000
+Chapter: Scanning
+
+5
+00:01:30,000 --> 00:01:49,000
+Chapter: Conclusion

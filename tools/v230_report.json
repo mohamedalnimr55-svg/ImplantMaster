@@ -1,0 +1,61 @@
+{
+  "new_offline_decision_labs": [
+    {
+      "id": 65,
+      "duration_seconds": 63.860026,
+      "cues": 5,
+      "decode_ok": true
+    },
+    {
+      "id": 66,
+      "duration_seconds": 61.7039,
+      "cues": 5,
+      "decode_ok": true
+    },
+    {
+      "id": 67,
+      "duration_seconds": 64.159343,
+      "cues": 5,
+      "decode_ok": true
+    },
+    {
+      "id": 68,
+      "duration_seconds": 64.202067,
+      "cues": 5,
+      "decode_ok": true
+    },
+    {
+      "id": 69,
+      "duration_seconds": 63.99254,
+      "cues": 5,
+      "decode_ok": true
+    },
+    {
+      "id": 70,
+      "duration_seconds": 65.347006,
+      "cues": 5,
+      "decode_ok": true
+    }
+  ],
+  "previous_media_assets_preserved": 18,
+  "software_tests": 83,
+  "external_caption_pairs_added": 0,
+  "android_apk_built": false,
+  "android_runtime_tested": false,
+  "coverage_current": {
+    "entries": 70,
+    "external_video_entries": 58,
+    "original_simulations": 10,
+    "reading_entries": 2,
+    "external_bilingual_draft_pairs": 1,
+    "original_bilingual_pairs": 10,
+    "independently_audio_verified_external_pairs": 0
+  },
+  "portable_browser_test": {
+    "offline": true,
+    "new_labs_played": 6,
+    "new_labs_dual_cues": 6,
+    "javascript_errors": 0,
+    "method": "Chromium page content; direct file navigation blocked by administrator; no Android runtime"
+  }
+}

@@ -1,0 +1,24 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261201152816
+Username: DESKTOP-P9SI3U7\hi55
+RunAs User: DESKTOP-P9SI3U7\hi55
+Configuration Name: 
+Machine: DESKTOP-P9SI3U7 (Microsoft Windows NT 10.0.19045.0)
+Host Application: powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File C:\Users\hi55\Downloads\ImplantMaster_v2.3.0_Build_Final\tools\Build-Windows.ps1
+Process ID: 12400
+PSVersion: 5.1.19041.6456
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.19041.6456
+BuildVersion: 10.0.19041.6456
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Build log: C:\Users\hi55\Downloads\ImplantMaster_v2.3.0_Build_Final\build-logs\build-20261201-152815.txt
+BUILD BLOCKED: Java 17 or 21 JDK not found. Install Android Studio (includes JBR) or Eclipse Temurin JDK 17, set JAVA_HOME if needed, and run again.
+**********************
+Windows PowerShell transcript end
+End time: 20261201152819
+**********************

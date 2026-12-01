@@ -1,0 +1,43 @@
+{
+  "baseline": "2.2",
+  "patch": "2.2.1",
+  "changes": [
+    {
+      "id": 21,
+      "url": "https://courses.gidedental.com/courses/vc-1000-guided-bone-regeneration/lessons/clinical-video-socket-preservation-after-a-lower-molar-extraction-using-an-allograft-and-a-d-ptfe-membrane-dr-sascha-a-jovanovic/",
+      "access_note": "Exact publisher lesson page; course access may be required. Playback and subtitles not checked.",
+      "status": "exact_lesson"
+    },
+    {
+      "id": 24,
+      "url": "https://courses.gidedental.com/video/vertical-and-horizontal-gbr-in-the-anterior-maxilla-using-an-auto-xenograft-mixture-pdgf-growth-factor-and-d-ptfe-membrane/",
+      "access_note": "Exact publisher listing found; page fetch timed out. Membership may be required. Playback and subtitles not checked.",
+      "status": "publisher_listing_fetch_failed"
+    },
+    {
+      "id": 27,
+      "url": "https://courses.gidedental.com/video/modified-free-connective-tissue-graft/",
+      "access_note": "Exact publisher listing; gIDE membership may be required. Playback and subtitles not checked.",
+      "status": "exact_listing"
+    },
+    {
+      "id": 38,
+      "url": "https://www.geistlich.com/en-au/dental-professionals/education/videos/product",
+      "access_note": "Public product-handling video index; select Bio-Oss Collagen. Individual video URL and subtitles not obtained.",
+      "status": "targeted_video_index"
+    },
+    {
+      "id": 39,
+      "url": "https://www.geistlich.com/en-au/dental-professionals/education/videos/product",
+      "access_note": "Public product-handling video index; select Bio-Gide. Individual video URL and subtitles not obtained.",
+      "status": "targeted_video_index"
+    }
+  ],
+  "new_external_srt_pairs": 0,
+  "android_build_tested": false,
+  "external_playback_tested": false,
+  "external_audio_reviewed": false,
+  "existing_media_preserved": 18,
+  "catalog_entries": 63,
+  "catalog_sync_checked": true
+}

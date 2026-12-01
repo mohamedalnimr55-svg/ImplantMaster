@@ -1,0 +1,517 @@
+[
+  {
+    "key": "planning",
+    "title": "Restoration-driven treatment plan",
+    "lessons": [
+      2,
+      3,
+      4,
+      56,
+      60
+    ],
+    "reference": "https://academy.iti.org/iti-academy-modules/narration/D03-M04C.html",
+    "steps": [
+      {
+        "title": "Define the treatment goal",
+        "detail": "Compare retaining the tooth, a removable option, a tooth-supported restoration and implant therapy. Record the reason for the selected approach."
+      },
+      {
+        "title": "Review patient risk",
+        "detail": "Record relevant systemic disease, medicines, smoking, periodontal status, hygiene and ability to attend maintenance. Resolve uncertainty with the supervising clinician."
+      },
+      {
+        "title": "Design the tooth first",
+        "detail": "On a teaching model or digital wax-up, specify crown contours, occlusal contacts, available restorative space and access for cleaning."
+      },
+      {
+        "title": "Review anatomy in three dimensions",
+        "detail": "For a justified CBCT, inspect the entire available volume within your competence and map relevant roots, canals, concavities and sinus boundaries. Document uncertainty rather than relying on one slice."
+      },
+      {
+        "title": "Agree on a plan and fallback",
+        "detail": "Present the proposed implant position, restoration and alternatives to the mentor. Define criteria for postponement or referral."
+      }
+    ],
+    "stop": "Unresolved medical risk, active oral disease or a restorative position that cannot be supported safely: do not progress.",
+    "output": "A documented, mentor-reviewed plan with a wax-up, imaging review and alternatives."
+  },
+  {
+    "key": "system",
+    "title": "Implant system and component selection",
+    "lessons": [
+      1,
+      33,
+      34
+    ],
+    "reference": "https://academy.iti.org/iti-academy-modules/narration/D02-M05.html",
+    "steps": [
+      {
+        "title": "Identify system",
+        "detail": "Record manufacturer, family, implant connection, platform and the specific product references. Distinguish body diameter from restorative platform."
+      },
+      {
+        "title": "Match the restoration",
+        "detail": "Use the wax-up and anatomy to compare feasible dimensions and connection options; do not choose an implant by the available drill kit alone."
+      },
+      {
+        "title": "Verify component availability",
+        "detail": "Confirm healing abutments, impression parts, scan bodies, prosthetic screws and replacement components are available for the exact platform."
+      },
+      {
+        "title": "Locate current manufacturer documents",
+        "detail": "Retrieve the current surgical and prosthetic IFU; record revision and catalogue numbers in the training worksheet."
+      },
+      {
+        "title": "Demonstrate compatibility",
+        "detail": "On a training model, show the correct driver, connection and parts to your mentor without forcing any component."
+      }
+    ],
+    "stop": "Unknown platform, unverified third-party compatibility or missing IFU: do not assemble or proceed.",
+    "output": "A complete component inventory and system-specific reference set."
+  },
+  {
+    "key": "osteotomy",
+    "title": "Osteotomy and placement rehearsal",
+    "lessons": [
+      5,
+      6,
+      7,
+      8,
+      44,
+      50,
+      60,
+      62,
+      65
+    ],
+    "reference": "https://academy.iti.org/iti-academy-modules/narration/D05-M07.html",
+    "steps": [
+      {
+        "title": "Plan the kit",
+        "detail": "Using the exact system IFU, lay out the instruments for the proposed implant and bone conditions. Identify sterile components and depth markings."
+      },
+      {
+        "title": "Rehearse on a model",
+        "detail": "Reproduce the planned position with a training jig and artificial bone. Explain each instrument and its purpose to the mentor."
+      },
+      {
+        "title": "Verify direction and depth",
+        "detail": "At each simulated check, compare the preparation with the intended restorative axis and anatomy. Identify errors before continuing."
+      },
+      {
+        "title": "Review thermal and mechanical risks",
+        "detail": "Demonstrate irrigation and instrument condition checks, and explain why a universal speed or sequence is not appropriate."
+      },
+      {
+        "title": "Record placement result",
+        "detail": "Record the simulated final position, system-specific stability findings and the intended healing plan. Review deviations with a mentor."
+      }
+    ],
+    "stop": "Unexpected anatomy, loss of orientation, equipment failure or inability to verify depth: stop and reassess with the supervisor.",
+    "output": "A supervised model rehearsal; no preset drilling sequence or torque is prescribed here."
+  },
+  {
+    "key": "healing",
+    "title": "Healing and loading decision",
+    "lessons": [
+      9,
+      10,
+      11,
+      35,
+      48,
+      60,
+      62,
+      66
+    ],
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/implant-placement-and-loading-protocols/1802",
+    "steps": [
+      {
+        "title": "Record the surgical baseline",
+        "detail": "Document implant identity, position, stability measurements when available, grafting and tissue closure from the teaching case."
+      },
+      {
+        "title": "Separate placement from loading",
+        "detail": "Classify the time of implant placement and time of restoration independently; do not treat immediate placement as permission for immediate loading."
+      },
+      {
+        "title": "Assess healing",
+        "detail": "Review symptoms, tissue appearance and available records. Explain which findings require clinician review before manipulation."
+      },
+      {
+        "title": "Plan the next visit",
+        "detail": "Choose a compatible healing or restorative component only after the supervisor has confirmed readiness and the healing pathway."
+      },
+      {
+        "title": "Prepare the restorative handoff",
+        "detail": "Communicate implant identity, tissue condition, imaging baseline and restrictions to the restoring clinician."
+      }
+    ],
+    "stop": "Suspected fixture mobility, persistent unexplained pain, infection or new sensory disturbance requires prompt clinical evaluation.",
+    "output": "A mentor-approved healing and restoration decision, not a calendar-only rule."
+  },
+  {
+    "key": "abutment",
+    "title": "Abutment decision and retention",
+    "lessons": [
+      12,
+      13,
+      36,
+      55,
+      57,
+      63
+    ],
+    "reference": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/-/226",
+    "steps": [
+      {
+        "title": "Identify the restorative interface",
+        "detail": "Decide whether the teaching case transfers the implant or an abutment level. Record the connection and compatible components."
+      },
+      {
+        "title": "Assess space and emergence",
+        "detail": "Review tissue depth, crown volume, angulation and access for cleaning. Compare stock, custom and Ti-base options with the laboratory."
+      },
+      {
+        "title": "Choose retention",
+        "detail": "Compare screw retrievability and access trajectory against cement-margin visibility and cleanability. Explain the trade-off for this case."
+      },
+      {
+        "title": "Verify the screw and driver",
+        "detail": "Check the exact component IFU and torque specification; demonstrate the matching calibrated driver on a model."
+      },
+      {
+        "title": "Check the proposed design",
+        "detail": "Request a design preview and confirm crown contours, material and future service access with the supervising clinician."
+      }
+    ],
+    "stop": "An incompatible part, inaccessible cement margin or unresolved restoration axis is a reason to redesign.",
+    "output": "A written abutment prescription and rationale."
+  },
+  {
+    "key": "scan",
+    "title": "Digital implant impression",
+    "lessons": [
+      14,
+      15,
+      16,
+      30,
+      54,
+      55,
+      58,
+      61
+    ],
+    "reference": "https://academy.iti.org/iti-academy-modules/narration/D04-M02.html",
+    "steps": [
+      {
+        "title": "Confirm the workflow",
+        "detail": "Ask the lab which implant interface, scan body and CAD library it supports. Record their exact product identifiers."
+      },
+      {
+        "title": "Prepare the model",
+        "detail": "On a training model, identify the emergence profile and plan how to capture it without losing important tissue information."
+      },
+      {
+        "title": "Check scan body seating",
+        "detail": "Demonstrate full seating and stability using the approved component and manufacturer instructions. Escalate uncertainty rather than scanning an unverified position."
+      },
+      {
+        "title": "Inspect the digital data",
+        "detail": "Review the scan body surface, nearby teeth or landmarks, opposing arch and bite registration. Re-scan incomplete or distorted teaching datasets."
+      },
+      {
+        "title": "Package the handoff",
+        "detail": "Include the implant identity, component, library, retention type, shade and intended crown design. Ask the lab to confirm data usability."
+      }
+    ],
+    "stop": "Uncertain seating, library mismatch or unreliable full-arch geometry: do not approve the dataset.",
+    "output": "A complete practice scan and lab handoff; a mentor checks accuracy."
+  },
+  {
+    "key": "delivery",
+    "title": "Final prosthesis delivery",
+    "lessons": [
+      17,
+      18,
+      37,
+      51,
+      55,
+      60,
+      61,
+      63,
+      67
+    ],
+    "reference": "https://academy.iti.org/iti-academy-modules/narration/D04-M12.html",
+    "steps": [
+      {
+        "title": "Verify the restoration",
+        "detail": "Match the received restoration and screws to the planned component identifiers. Examine contacts, contour and access before fitting on a model."
+      },
+      {
+        "title": "Assess seating and fit",
+        "detail": "Demonstrate how the intended interface is checked, including appropriate imaging when clinically indicated. Explain why a screw must not force a poorly fitting restoration into place."
+      },
+      {
+        "title": "Review retention protocol",
+        "detail": "Find the manufacturer-specific torque and calibrated driver requirements. For cement retention, plan safe access to remove excess cement."
+      },
+      {
+        "title": "Check function and cleanability",
+        "detail": "Review static and dynamic contacts, access for hygiene, contour and patient-specific functional risks with your mentor."
+      },
+      {
+        "title": "Record the baseline",
+        "detail": "Document components, applied torque if relevant, clinical findings, appropriate radiograph and recall plan in the fictional record."
+      }
+    ],
+    "stop": "Incomplete seating, uncertainty about compatibility or unexplained occlusal interference: do not finalize.",
+    "output": "A documented practice delivery with a verified manufacturer-specific protocol."
+  },
+  {
+    "key": "guided",
+    "title": "Guided surgery verification",
+    "lessons": [
+      19,
+      43,
+      46,
+      42,
+      62
+    ],
+    "reference": "https://academy.iti.org/iti-academy-modules/narration/D04-M03A.html",
+    "steps": [
+      {
+        "title": "Review the datasets",
+        "detail": "Check identification, scan quality and DICOM-to-surface registration in a teaching case."
+      },
+      {
+        "title": "Review prosthetic planning",
+        "detail": "Confirm the proposed tooth and implant axes, anatomy and available restorative space."
+      },
+      {
+        "title": "Verify guide design",
+        "detail": "Inspect support, seating, access, sleeve and drill compatibility against the guide and system documents."
+      },
+      {
+        "title": "Test fit on the model",
+        "detail": "Check repeatable seating, stability and available opening. Rehearse the intended sequence using the correct training kit."
+      },
+      {
+        "title": "Define conversion criteria",
+        "detail": "Discuss what to do if the guide does not fit or anatomy differs from the plan; agree with the mentor before any patient use."
+      }
+    ],
+    "stop": "Registration error, guide instability or incompatible kit: stop; a guide is not a substitute for clinical judgment.",
+    "output": "A checked guide and mentor-reviewed rehearsal."
+  },
+  {
+    "key": "immediate",
+    "title": "Immediate placement and provisionalization",
+    "lessons": [
+      20,
+      52,
+      63
+    ],
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/selection-criteria-for-immediate-implant-placement-and-immediate-loading-for-single-tooth-replacement-in-the-maxillary-esthetic-zone/2305",
+    "steps": [
+      {
+        "title": "Assess the indication",
+        "detail": "Use a teaching case to evaluate tooth prognosis and alternatives before proposing extraction."
+      },
+      {
+        "title": "Review the site",
+        "detail": "Assess socket anatomy, facial tissues, infection considerations, available bone and esthetic risk with a mentor."
+      },
+      {
+        "title": "Plan the restorative position",
+        "detail": "Simulate an achievable restoration-driven implant position and identify the consequences of a socket-driven axis."
+      },
+      {
+        "title": "Separate the decisions",
+        "detail": "Explain why feasibility of immediate placement does not establish suitability for immediate provisionalization or loading."
+      },
+      {
+        "title": "Prepare a fallback",
+        "detail": "Agree on a non-implant provisional and staged approach if the planned position or stability cannot be achieved."
+      }
+    ],
+    "stop": "Unfavorable anatomy, unacceptable esthetic risk or inadequate stability: reconsider the protocol under specialist supervision.",
+    "output": "A defensible treatment choice and contingency plan, not an automatic immediate implant."
+  },
+  {
+    "key": "gbr",
+    "title": "Graft and membrane planning",
+    "lessons": [
+      21,
+      22,
+      23,
+      24,
+      38,
+      39,
+      40,
+      59,
+      63
+    ],
+    "reference": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/principles-of-staged-bone-augmentation/8501",
+    "steps": [
+      {
+        "title": "Characterize the defect",
+        "detail": "On a teaching CBCT and model, describe the missing bone in relation to the planned restorative implant position."
+      },
+      {
+        "title": "Choose a staged or simultaneous strategy",
+        "detail": "Explain whether the desired implant position and stability are achievable, and why the defect might require staging."
+      },
+      {
+        "title": "Compare graft options",
+        "detail": "Explain autogenous, allogeneic, xenogeneic and synthetic materials in terms of source, indication, handling, risks and product IFU."
+      },
+      {
+        "title": "Review barrier and wound management",
+        "detail": "On a model, identify the need for space maintenance, membrane stability and the ability to achieve planned wound closure; rehearse with a mentor."
+      },
+      {
+        "title": "Plan surveillance",
+        "detail": "Define follow-up and signs requiring early review, including wound breakdown or suspected infection. Discuss management before attempting patient surgery."
+      }
+    ],
+    "stop": "Complex defects, insufficient planned tissue coverage or uncertain management of complications require specialist planning.",
+    "output": "A reasoned graft/membrane selection and supervised model exercise."
+  },
+  {
+    "key": "sinus",
+    "title": "Sinus elevation assessment",
+    "lessons": [
+      25,
+      26,
+      53,
+      68
+    ],
+    "reference": "https://academy.iti.org/academy/theory-and-principles/learning-module/-/module/principles-of-sinus-floor-elevation/4301",
+    "steps": [
+      {
+        "title": "Review sinus history and imaging",
+        "detail": "Assess a teaching case for symptoms, relevant anatomy, pathology and the intended restorative site; seek appropriate radiology or ENT input when indicated."
+      },
+      {
+        "title": "Assess residual support",
+        "detail": "Review available bone for the desired position, dimensions and expected stability without using one universal numerical threshold."
+      },
+      {
+        "title": "Compare alternatives",
+        "detail": "Discuss short implants where appropriate, transcrestal versus lateral elevation, staging and non-implant alternatives."
+      },
+      {
+        "title": "Review specialist instrumentation",
+        "detail": "Identify the proposed kit and source-specific technique in a model demonstration; explain the boundaries of your training."
+      },
+      {
+        "title": "Plan complications and follow-up",
+        "detail": "Discuss membrane perforation, bleeding and postoperative sinus symptoms with a specialist before any clinical attempt."
+      }
+    ],
+    "stop": "Suspected sinus disease, unresolved anatomy or inability to manage complications: refer or defer.",
+    "output": "A specialist-reviewed decision pathway; not a standalone surgical protocol."
+  },
+  {
+    "key": "fullarch",
+    "title": "Full-arch rehabilitation planning",
+    "lessons": [
+      28,
+      29,
+      41,
+      49,
+      69
+    ],
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/loading-protocols-for-fixed-prostheses-in-edentulous-jaws/1313",
+    "steps": [
+      {
+        "title": "Compare fixed and removable options",
+        "detail": "Assess a fictional patient’s functional goals, hygiene ability, lip support and maintenance requirements."
+      },
+      {
+        "title": "Plan the prosthesis first",
+        "detail": "Review tooth arrangement, restorative space, arch form and bone distribution before selecting implant count or positions."
+      },
+      {
+        "title": "Plan the interface",
+        "detail": "Coordinate multi-unit or overdenture attachment choices with the laboratory, verifying compatibility and required prosthetic space."
+      },
+      {
+        "title": "Verify the transfer and loading strategy",
+        "detail": "Discuss impression or scan accuracy, passive fit checks, stability and an alternative provisional with a specialist."
+      },
+      {
+        "title": "Plan service and maintenance",
+        "detail": "Document cleaning access, repairability, expected follow-up and long-term costs for the fictional case."
+      }
+    ],
+    "stop": "A fixed implant count alone does not establish suitability. Complex full-arch cases require specialist supervision.",
+    "output": "A multidisciplinary, prosthesis-driven plan."
+  },
+  {
+    "key": "maintenance",
+    "title": "Maintenance and complications",
+    "lessons": [
+      31,
+      32,
+      45,
+      47,
+      55,
+      70
+    ],
+    "reference": "https://www.efp.org/education/continuing-education/clinical-guidelines/guideline-on-treatment-of-peri-implant-diseases/",
+    "steps": [
+      {
+        "title": "Establish baseline records",
+        "detail": "Document clinical tissue findings, probing where appropriate, and suitable reference imaging at the restorative baseline."
+      },
+      {
+        "title": "Review risk and hygiene",
+        "detail": "Evaluate a teaching case for plaque control, periodontal history, smoking and access to clean the restoration."
+      },
+      {
+        "title": "Distinguish problems",
+        "detail": "Differentiate suspected mucositis, progressive peri-implant bone loss and mechanical loosening; explain why baseline comparison matters."
+      },
+      {
+        "title": "Escalate appropriately",
+        "detail": "Explain findings that require prompt specialist evaluation rather than repeated tightening or empirical treatment."
+      },
+      {
+        "title": "Plan supportive care",
+        "detail": "Develop an individualized recall and maintenance plan with the treating team and review adherence."
+      }
+    ],
+    "stop": "Fixture mobility, rapidly progressive findings or suspected acute infection need prompt clinical assessment.",
+    "output": "A risk-based supportive care plan and differential diagnosis exercise."
+  },
+  {
+    "key": "softtissue",
+    "title": "Soft-tissue assessment and graft decision",
+    "lessons": [
+      27
+    ],
+    "reference": "https://academy.iti.org/academy/consensus-database/consensus-statement/-/consensus/esthetics-in-implant-dentistry/1319",
+    "steps": [
+      {
+        "title": "Assess the tissue phenotype",
+        "detail": "Describe tissue thickness, keratinized mucosa, recession and hygiene access in a teaching case."
+      },
+      {
+        "title": "Define the treatment objective",
+        "detail": "Distinguish a volume or contour goal from a keratinized-tissue or functional goal; do not assume every thin site needs grafting."
+      },
+      {
+        "title": "Review donor and substitute options",
+        "detail": "Compare connective tissue graft, free gingival graft and relevant substitutes with a specialist, including morbidity and limitations."
+      },
+      {
+        "title": "Rehearse on a model",
+        "detail": "Discuss recipient and donor site anatomy, wound stability and closure in a supervised simulation."
+      },
+      {
+        "title": "Evaluate the outcome",
+        "detail": "Describe how healing, tissue contours and cleanability would be documented over time."
+      }
+    ],
+    "stop": "Uncertain indication or insufficient donor/recipient site competence: refer for specialist assessment.",
+    "output": "A documented soft-tissue goal and specialist-reviewed plan."
+  }
+]

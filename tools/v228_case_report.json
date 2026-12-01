@@ -1,0 +1,22 @@
+{
+  "version": "2.2.8",
+  "updated_lesson_ids": [
+    4,
+    7,
+    14,
+    19,
+    37,
+    55
+  ],
+  "new_companion_links": 7,
+  "new_external_subtitle_pairs": 0,
+  "new_external_videos": 0,
+  "source_type": "illustrated commercial case articles and independent consensus, not video transcripts",
+  "sources": [
+    "https://glidewelldental.com/education/chairside-magazine/volume-21-issue-1/digital-implant-workflow",
+    "https://glidewelldental.com/education/chairside-magazine/volume-20-issue-2/freehand-implant-placement-recipe",
+    "https://doi.org/10.1111/clr.13309"
+  ],
+  "clinical_review": "authoring and source comparison only; not independent specialist validation",
+  "apk": "not built"
+}
