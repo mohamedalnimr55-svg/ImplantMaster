@@ -1,0 +1,30 @@
+name: Build Android APK
+on: [workflow_dispatch, push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+      - name: Validate subtitle integration
+        run: python3 -m unittest discover -s tools -v
+      - name: Test provider caption selection
+        run: node tools/test_provider_captions.js
+      - name: Test native playback policy
+        run: |
+          mkdir -p /tmp/implant-policy
+          javac -d /tmp/implant-policy app/src/main/java/com/implantsprint/learn/PlaybackPolicy.java tools/PlaybackPolicyTest.java
+          java -cp /tmp/implant-policy com.implantsprint.learn.PlaybackPolicyTest
+      - run: gradle :app:assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ImplantMaster-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
