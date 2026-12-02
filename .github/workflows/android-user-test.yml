@@ -67,6 +67,8 @@ jobs:
           try:
               print(adb("install","-r","apk/ImplantMaster-v2.3.0-debug.apk"))
               check("APK installed",pkg in adb("shell","pm","list","packages",pkg))
+              adb("shell","svc","wifi","disable");adb("shell","svc","data","disable")
+              check("Wi-Fi disabled",adb("shell","settings","get","global","wifi_on").strip()=="0")
               adb("shell","am","start","-W","-n",pkg+"/.MainActivity")
               def targets():
                   pid=adb("shell","pidof",pkg).strip().split()[0]
@@ -126,7 +128,15 @@ jobs:
               ev("document.querySelector('.case-options button').click()")
               check("Case feedback",ev("!!document.querySelector('.case-options button.correct,.case-options button.incorrect')"))
               snap("03-case")
-              ev("document.querySelector('#casesBack').click();show(65)")
+              ev("document.querySelector('#casesBack').click();show(47)")
+              check("Offline review available",ev("document.querySelector('.offline-actions button').textContent==='Play offline revision'"))
+              ev("document.querySelector('.offline-actions button').click()")
+              wait(lambda:"NativePlayerActivity" in adb("shell","dumpsys","activity","activities"))
+              check("Offline review opens in native player");time.sleep(4)
+              check("Offline review captions loaded",visible("CC: en | AR 0 / EN"))
+              snap("04a-offline-review")
+              adb("shell","input","keyevent","4");time.sleep(2)
+              ev("show(65)")
               check("Offline lab opens",ev("document.querySelector('#onlineArea').textContent.includes('Play offline simulation')"))
               snap("04-offline-lab")
               ev("document.querySelector('#onlineArea button').click()")

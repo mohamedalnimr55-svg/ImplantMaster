@@ -11,7 +11,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
       - name: Set up JDK 17
@@ -33,6 +33,12 @@ jobs:
           sdkmanager --version
           test -f "$ANDROID_HOME/platforms/android-35/android.jar"
           test -x "$ANDROID_HOME/build-tools/35.0.0/aapt2"
+      - name: Generate offline revision videos
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak fonts-dejavu-core
+          python3 -m pip install --user Pillow
+          python3 tools/build_travel_reviews.py
       - name: Build debug APK
         run: gradle --no-daemon --stacktrace :app:assembleDebug
       - name: Verify packaged launcher and unchanged course inventory
@@ -54,6 +60,13 @@ jobs:
               assert len({str(x["id"]) for x in catalog}) == 70
               ET.fromstring(z.read("assets/implant-mark.svg"))
               assert "assets/index.html" in z.namelist()
+              reviews=json.loads(z.read("assets/offline_reviews/manifest.json"))
+              assert len(reviews)==58
+              for row in reviews:
+                  assert z.getinfo(f"assets/offline_reviews/{row['id']}.mp4").file_size==row["bytes"]
+                  assert z.getinfo(f"assets/offline_reviews/{row['id']}.en.srt").file_size>0
+              for row in catalog:
+                  if row.get("original_simulation"): assert z.getinfo(f"assets/lessons/{row['id']}.mp4").file_size>0
           print("PASS: packaged adaptive icon, 70 unique lessons, original brand asset")
           PY
       - name: Prepare APK
