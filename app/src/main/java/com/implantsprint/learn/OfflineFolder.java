@@ -1,0 +1,24 @@
+package com.implantsprint.learn;
+import android.content.*;
+import android.database.Cursor;
+import android.net.Uri;
+import android.provider.DocumentsContract;
+import android.media.MediaMetadataRetriever;
+import android.graphics.Bitmap;
+import java.io.*;
+import java.util.*;
+import org.json.*;
+final class OfflineFolder {
+ static File root(Context c){return new File(c.getFilesDir(),"offline_originals");}
+ static File photos(Context c){File f=new File(c.getFilesDir(),"offline_images");f.mkdirs();return f;}
+ static File captions(Context c){File f=new File(c.getFilesDir(),"offline_captions");f.mkdirs();return f;}
+ static Set<Integer> valid(Context c)throws Exception{Set<Integer>s=new HashSet<>();try(InputStream in=c.getAssets().open("catalog.json");ByteArrayOutputStream b=new ByteArrayOutputStream()){byte[] buf=new byte[8192];int n;while((n=in.read(buf))!=-1)b.write(buf,0,n);JSONArray a=new JSONArray(b.toString("UTF-8"));for(int i=0;i<a.length();i++){JSONObject o=a.getJSONObject(i);if("video".equals(o.optString("kind"))&&!o.optBoolean("original_simulation"))s.add(o.getInt("id"));}}return s;}
+ static void copy(Context c,Uri uri,File dst,long limit)throws Exception{dst.getParentFile().mkdirs();try(InputStream in=c.getContentResolver().openInputStream(uri);FileOutputStream out=new FileOutputStream(dst)){if(in==null)throw new IOException("Unreadable file");byte[] b=new byte[65536];int n;long total=0;while((n=in.read(b))!=-1){total+=n;if(total>limit)throw new IOException("File too large");out.write(b,0,n);}}}
+ static void frames(Context c,File file,String id)throws Exception{MediaMetadataRetriever m=new MediaMetadataRetriever();try{m.setDataSource(file.getAbsolutePath());if(!"yes".equals(m.extractMetadata(MediaMetadataRetriever.METADATA_KEY_HAS_VIDEO)))throw new IOException("Not video");long dur=Long.parseLong(m.extractMetadata(MediaMetadataRetriever.METADATA_KEY_DURATION));if(dur<=0)throw new IOException("Invalid duration");for(int i=0;i<3;i++){try{Bitmap b=m.getScaledFrameAtTime(dur*1000*(i+1)/4,MediaMetadataRetriever.OPTION_CLOSEST_SYNC,640,360);if(b!=null){try(FileOutputStream out=new FileOutputStream(new File(photos(c),id+"-"+i+".jpg"))){b.compress(Bitmap.CompressFormat.JPEG,82,out);}finally{b.recycle();}}}catch(Exception ignored){}}}finally{m.release();}}
+ static String importTree(Context c,Uri tree)throws Exception{Set<Integer> valid=valid(c);Uri children=DocumentsContract.buildChildDocumentsUriUsingTree(tree,DocumentsContract.getTreeDocumentId(tree));Map<String,List<Uri>> vids=new HashMap<>(),subs=new HashMap<>();int unmatched=0,failed=0,added=0,skipped=0,cc=0;
+ try(Cursor cur=c.getContentResolver().query(children,new String[]{DocumentsContract.Document.COLUMN_DOCUMENT_ID,DocumentsContract.Document.COLUMN_DISPLAY_NAME},null,null,null)){if(cur==null)throw new IOException("Cannot list folder");while(cur.moveToNext()){String name=cur.getString(1);if(name==null)continue;java.util.regex.Matcher m=java.util.regex.Pattern.compile("^(?:lesson[-_ ]?)?0*([1-9][0-9]?)(?:\\.(ar|en)\\.srt|\\.(mp4|mkv|webm|mov))$",java.util.regex.Pattern.CASE_INSENSITIVE).matcher(name);if(!m.matches()){if(name.toLowerCase(Locale.ROOT).matches(".*\\.(mp4|mkv|webm|mov|srt)$"))unmatched++;continue;}int id=Integer.parseInt(m.group(1));if(!valid.contains(id)){unmatched++;continue;}Uri u=DocumentsContract.buildDocumentUriUsingTree(tree,cur.getString(0));if(m.group(2)==null)vids.computeIfAbsent(""+id,k->new ArrayList<>()).add(u);else subs.computeIfAbsent(id+"."+m.group(2).toLowerCase(Locale.ROOT),k->new ArrayList<>()).add(u);}}
+ for(Map.Entry<String,List<Uri>> e:vids.entrySet()){String id=e.getKey();File dst=new File(root(c),id+".mp4"),tmp=new File(root(c),id+".part");if(e.getValue().size()!=1){unmatched+=e.getValue().size();continue;}if(dst.isFile()){skipped++;try{frames(c,dst,id);}catch(Exception ignored){}continue;}try{copy(c,e.getValue().get(0),tmp,2147483648L);frames(c,tmp,id);if(!tmp.renameTo(dst))throw new IOException("Rename failed");added++;}catch(Exception ex){failed++;tmp.delete();}}
+ for(Map.Entry<String,List<Uri>> e:subs.entrySet()){String k=e.getKey(),id=k.split("\\.")[0];if(e.getValue().size()!=1||!new File(root(c),id+".mp4").isFile()){unmatched+=e.getValue().size();continue;}File dst=new File(captions(c),k+".srt"),tmp=new File(captions(c),k+".part");try{copy(c,e.getValue().get(0),tmp,2000000L);byte[] b=java.nio.file.Files.readAllBytes(tmp.toPath());if(NativePlayerActivity.parse(new String(b,java.nio.charset.StandardCharsets.UTF_8)).isEmpty())throw new IOException("Invalid SRT");if(!tmp.renameTo(dst))throw new IOException("Rename failed");cc++;}catch(Exception ex){failed++;tmp.delete();}}
+ return "Imported "+added+" videos · "+skipped+" already stored · "+cc+" SRT · "+unmatched+" unmatched/duplicate · "+failed+" failed. / تم الاستيراد؛ راجع الملفات غير المطابقة.";
+ }
+}

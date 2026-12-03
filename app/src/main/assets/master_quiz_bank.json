@@ -1,0 +1,492 @@
+[
+  {
+    "id": 1,
+    "en": "Restoration-driven implant dimensions and compatible components",
+    "bad": "Stock availability alone determines dimensions",
+    "ar": "الأبعاد حسب التركيبة والتشريح وتوافق المكونات",
+    "badar": "اختيار المقاس حسب المتوفر فقط"
+  },
+  {
+    "id": 2,
+    "en": "Plan crown, occlusion and alternatives before the implant",
+    "bad": "Center the implant in available bone regardless of crown",
+    "ar": "خطط للكراون والإطباق والبدائل أولًا",
+    "badar": "ضع الزرعة في منتصف العظم دون اعتبار للتركيبة"
+  },
+  {
+    "id": 3,
+    "en": "Assess medical history and coordinate medication decisions",
+    "bad": "Stop medications automatically before treatment",
+    "ar": "قيّم التاريخ الطبي ونسّق قرارات الأدوية",
+    "badar": "أوقف الأدوية تلقائيًا قبل العلاج"
+  },
+  {
+    "id": 4,
+    "en": "Verify CBCT slices and registration against the planned crown",
+    "bad": "Trust automatic segmentation without inspection",
+    "ar": "راجع مقاطع الأشعة والتسجيل مع الكراون المخطط",
+    "badar": "اعتمد على التقسيم الآلي دون مراجعة"
+  },
+  {
+    "id": 5,
+    "en": "Match the surgical kit and verify drill geometry",
+    "bad": "Mix drills from different systems without verification",
+    "ar": "طابق العدة وتحقق من هندسة الحفر",
+    "badar": "اخلط أدوات الأنظمة دون تحقق"
+  },
+  {
+    "id": 6,
+    "en": "Follow the exact iEXCEL implant and tool instructions",
+    "bad": "Use one drilling protocol for all implant bodies",
+    "ar": "اتبع تعليمات جسم الزرعة والأدوات المطابقة",
+    "badar": "استخدم بروتوكول حفر واحد لكل الزرعات"
+  },
+  {
+    "id": 7,
+    "en": "Stop and reassess unexpected deviation from the plan",
+    "bad": "Continue preparation despite uncertain anatomy",
+    "ar": "توقف وأعد التقييم عند انحراف الخطة",
+    "badar": "استمر في التحضير رغم عدم وضوح التشريح"
+  },
+  {
+    "id": 8,
+    "en": "Distinguish surgery, healing and restorative stages",
+    "bad": "Apply one loading interval to every case",
+    "ar": "ميّز مراحل الجراحة والالتئام والتركيب",
+    "badar": "طبّق مدة تحميل واحدة لكل الحالات"
+  },
+  {
+    "id": 9,
+    "en": "Assess healing before uncovering and use compatible tools",
+    "bad": "Uncover on a fixed date without assessment",
+    "ar": "قيّم الالتئام قبل الكشف واستخدم الأدوات المتوافقة",
+    "badar": "اكشف الزرعة في موعد ثابت بلا تقييم"
+  },
+  {
+    "id": 10,
+    "en": "Promptly assess increasing pain or altered sensation",
+    "bad": "Dismiss these findings as routine healing",
+    "ar": "قيّم الألم المتزايد أو تغير الإحساس فورًا",
+    "badar": "اعتبر هذه العلامات التئامًا طبيعيًا"
+  },
+  {
+    "id": 11,
+    "en": "Investigate the cause of complications and escalate urgent findings",
+    "bad": "Treat symptoms blindly without assessment",
+    "ar": "ابحث عن السبب وصعّد العلامات العاجلة",
+    "badar": "عالج الأعراض دون تقييم السبب"
+  },
+  {
+    "id": 12,
+    "en": "Record impression level, system and matching library",
+    "bad": "Use implant-level and abutment-level parts interchangeably",
+    "ar": "سجل مستوى الطبعة والنظام والمكتبة المطابقة",
+    "badar": "بدّل المكونات بين المستويين بلا تحقق"
+  },
+  {
+    "id": 13,
+    "en": "Choose retention considering retrievability and cement risk",
+    "bad": "Choose screw retention or cement retention universally",
+    "ar": "اختر التثبيت حسب إمكانية الاسترجاع ومخاطر الأسمنت",
+    "badar": "اختر نوع تثبيت واحد لكل الحالات"
+  },
+  {
+    "id": 14,
+    "en": "Verify scan-body compatibility and complete seating",
+    "bad": "Choose a scan body only by shape",
+    "ar": "تحقق من توافق الاسكان بودي وجلوسه الكامل",
+    "badar": "اختر الاسكان بودي حسب الشكل فقط"
+  },
+  {
+    "id": 15,
+    "en": "Inspect captured scan-body surfaces and registration",
+    "bad": "Send incomplete scan data to the laboratory",
+    "ar": "افحص أسطح الاسكان بودي والتسجيل",
+    "badar": "أرسل بيانات سكان ناقصة للمعمل"
+  },
+  {
+    "id": 16,
+    "en": "Check coping stability and impression integrity",
+    "bad": "Accept a displaced impression coping",
+    "ar": "تحقق من ثبات مكون الطبعة وسلامتها",
+    "badar": "اقبل مكون طبعة متحركًا"
+  },
+  {
+    "id": 17,
+    "en": "Evaluate tissue response and cleansability of the provisional",
+    "bad": "Transfer an inflamed emergence contour without revision",
+    "ar": "قيّم استجابة الأنسجة وقابلية التنظيف للتركيبة المؤقتة",
+    "badar": "انقل كونتور ملتهب دون تعديل"
+  },
+  {
+    "id": 18,
+    "en": "Check margins and residual cement after seating",
+    "bad": "Ignore subgingival cement if the crown looks good",
+    "ar": "افحص الحواف وبقايا الأسمنت بعد الجلوس",
+    "badar": "تجاهل الأسمنت تحت اللثة إذا بدا الكراون جيدًا"
+  },
+  {
+    "id": 19,
+    "en": "Verify registration, guide stability and contingency plan",
+    "bad": "Assume a surgical guide removes all anatomical risk",
+    "ar": "تحقق من التسجيل وثبات الدليل والخطة البديلة",
+    "badar": "افترض أن الدليل يلغي المخاطر التشريحية"
+  },
+  {
+    "id": 20,
+    "en": "Evaluate immediate placement and loading eligibility separately",
+    "bad": "Promise both before assessing the site",
+    "ar": "قيّم صلاحية الزراعة الفورية والتحميل كلًا على حدة",
+    "badar": "اعد بكليهما قبل تقييم الموقع"
+  },
+  {
+    "id": 21,
+    "en": "Socket preservation limits but does not eliminate remodeling",
+    "bad": "Socket grafting guarantees no ridge resorption",
+    "ar": "حفظ السنخ يحد من التغير ولا يمنعه بالكامل",
+    "badar": "الجرافت يضمن عدم امتصاص العرف"
+  },
+  {
+    "id": 22,
+    "en": "Stage augmentation when correct positioning or stability is not feasible",
+    "bad": "Compromise implant position to avoid staging",
+    "ar": "فكّر في الزيادة المرحلية إذا تعذر الموضع أو الثبات المناسب",
+    "badar": "ضحّ بموضع الزرعة لتجنب المراحل"
+  },
+  {
+    "id": 23,
+    "en": "Assess defect geometry, tissue and regenerative space",
+    "bad": "Treat a product demonstration as comparative evidence",
+    "ar": "قيّم شكل العيب والأنسجة والمساحة التجديدية",
+    "badar": "اعتبر عرض المنتج دليلًا مقارنًا مستقلًا"
+  },
+  {
+    "id": 24,
+    "en": "Combined vertical defects need specialist-supervised planning",
+    "bad": "A video alone establishes competence for advanced GBR",
+    "ar": "العيوب الرأسية المركبة تحتاج تخطيطًا وإشرافًا متخصصًا",
+    "badar": "مشاهدة الفيديو وحدها تكفي لإتقان GBR المتقدم"
+  },
+  {
+    "id": 25,
+    "en": "Select sinus approach using anatomy, residual bone and health",
+    "bad": "Select the approach from one height measurement alone",
+    "ar": "اختر طريقة رفع الجيب وفق التشريح والعظم والصحة",
+    "badar": "اختر الطريقة من قياس ارتفاع واحد فقط"
+  },
+  {
+    "id": 26,
+    "en": "Assess stability and sinus conditions before simultaneous placement",
+    "bad": "Simultaneous placement is mandatory in every sinus lift",
+    "ar": "قيّم الثبات وحالة الجيب قبل الزراعة المتزامنة",
+    "badar": "الزراعة المتزامنة إلزامية في كل رفع جيب"
+  },
+  {
+    "id": 27,
+    "en": "Define tissue objective and assess recipient and donor sites",
+    "bad": "Choose connective tissue graft without an objective",
+    "ar": "حدد الهدف النسيجي وقيّم الموقعين المستقبل والمانح",
+    "badar": "اختر طعم النسيج دون هدف محدد"
+  },
+  {
+    "id": 28,
+    "en": "Assess restorative space, attachment compatibility and maintenance",
+    "bad": "Choose the attachment without checking space",
+    "ar": "قيّم المساحة وتوافق الاتاتشمنت والصيانة",
+    "badar": "اختر الاتاتشمنت دون فحص المساحة"
+  },
+  {
+    "id": 29,
+    "en": "Assess implant distribution, prosthesis and loading eligibility",
+    "bad": "A technique name alone defines implant count and loading",
+    "ar": "قيّم توزيع الزرعات والتركيبة وصلاحية التحميل",
+    "badar": "اسم التقنية وحده يحدد العدد والتحميل"
+  },
+  {
+    "id": 30,
+    "en": "Verify full-arch scan accuracy and passive fit",
+    "bad": "A digital file guarantees passive fit",
+    "ar": "تحقق من دقة سكان الفك الكامل والملاءمة السلبية",
+    "badar": "الملف الرقمي يضمن الملاءمة السلبية"
+  },
+  {
+    "id": 31,
+    "en": "Investigate fracture cause including occlusion and interface",
+    "bad": "Repair ceramic fracture without investigating cause",
+    "ar": "ابحث عن سبب الكسر والإطباق والواجهة",
+    "badar": "أصلح السيراميك دون بحث السبب"
+  },
+  {
+    "id": 32,
+    "en": "Combine inflammation findings with bone-level changes",
+    "bad": "Diagnose peri-implantitis from probing depth alone",
+    "ar": "اجمع علامات الالتهاب وتغير مستويات العظم",
+    "badar": "شخّص التهاب ما حول الزرعة من عمق السبر فقط"
+  },
+  {
+    "id": 33,
+    "en": "Verify platform, connection and component availability",
+    "bad": "Same diameter guarantees compatibility",
+    "ar": "تحقق من البلاتفورم والاتصال وتوفر المكونات",
+    "badar": "تساوي القطر يضمن التوافق"
+  },
+  {
+    "id": 34,
+    "en": "Follow i-System-specific drill depth and markings",
+    "bad": "Transfer the i-System protocol to unrelated systems",
+    "ar": "اتبع عمق وعلامات الحفر الخاصة بالنظام",
+    "badar": "انقل بروتوكول النظام لأنظمة أخرى"
+  },
+  {
+    "id": 35,
+    "en": "Interpret torque and ISQ in their clinical context",
+    "bad": "A single value proves integration",
+    "ar": "فسر العزم وISQ وفق السياق الإكلينيكي",
+    "badar": "قيمة واحدة تثبت الاندماج العظمي"
+  },
+  {
+    "id": 36,
+    "en": "Select abutment using geometry, tissue and restorative space",
+    "bad": "Select abutment by price or appearance alone",
+    "ar": "اختر الأباتمنت حسب الهندسة والأنسجة والمساحة",
+    "badar": "اختر الأباتمنت حسب السعر أو الشكل فقط"
+  },
+  {
+    "id": 37,
+    "en": "Verify seating and contacts before specified torque",
+    "bad": "Use additional torque to force a crown to seat",
+    "ar": "تحقق من الجلوس والتلامسات قبل العزم المحدد",
+    "badar": "زِد العزم لإجبار الكراون على الجلوس"
+  },
+  {
+    "id": 38,
+    "en": "Select graft based on defect, goal and evidence",
+    "bad": "Select graft solely by marketing",
+    "ar": "اختر الجرافت وفق العيب والهدف والأدلة",
+    "badar": "اختر الجرافت حسب الإعلان فقط"
+  },
+  {
+    "id": 39,
+    "en": "Maintain membrane stability and soft-tissue coverage",
+    "bad": "Membrane placement guarantees regeneration",
+    "ar": "راع ثبات الممبرين وتغطية الأنسجة",
+    "badar": "وضع الممبرين يضمن التجدد"
+  },
+  {
+    "id": 40,
+    "en": "Assess socket walls, infection and future restoration",
+    "bad": "Graft any socket without defect assessment",
+    "ar": "قيّم جدران السنخ والعدوى والتركيبة المستقبلية",
+    "badar": "ضع الجرافت في أي سنخ دون تقييم"
+  },
+  {
+    "id": 41,
+    "en": "Verify impression level and full-arch positional accuracy",
+    "bad": "Mix copings from different levels and systems",
+    "ar": "تحقق من مستوى الطبعة ودقة مواقع الفك الكامل",
+    "badar": "اخلط مكونات الطبعة بين الأنظمة والمستويات"
+  },
+  {
+    "id": 42,
+    "en": "Check guide stability and restoration fit independently",
+    "bad": "Use screws to pull an ill-fitting restoration into position",
+    "ar": "تحقق من ثبات الدليل وملاءمة التركيبة كلًا على حدة",
+    "badar": "استخدم المسامير لإجبار التركيبة غير الملائمة"
+  },
+  {
+    "id": 43,
+    "en": "Verify sleeve offset and compatible guide tools",
+    "bad": "Use guide offsets interchangeably",
+    "ar": "تحقق من إزاحة السليف والأدوات المتوافقة",
+    "badar": "بدّل إزاحات الأدلة دون تحقق"
+  },
+  {
+    "id": 44,
+    "en": "Check kit IFU and anatomical limits for the grafted site",
+    "bad": "Copy case-specific drilling settings to every patient",
+    "ar": "راجع تعليمات العدة والحدود التشريحية للموقع المطعّم",
+    "badar": "انسخ إعدادات الحفر للحالات كلها"
+  },
+  {
+    "id": 45,
+    "en": "Individualize maintenance and document baseline findings",
+    "bad": "Use identical recall intervals for every patient",
+    "ar": "خصص المتابعة وسجل خط الأساس",
+    "badar": "استخدم فترة متابعة واحدة لكل المرضى"
+  },
+  {
+    "id": 46,
+    "en": "Validate digital registration and guide fit",
+    "bad": "Digital guidance guarantees correct placement",
+    "ar": "تحقق من التسجيل الرقمي وملاءمة الدليل",
+    "badar": "الدليل الرقمي يضمن الوضع الصحيح"
+  },
+  {
+    "id": 47,
+    "en": "Identify the mobile interface before treating a loose restoration",
+    "bad": "Try drivers blindly on an unknown connection",
+    "ar": "حدد الواجهة المتحركة قبل علاج التركيبة المرتخية",
+    "badar": "جرّب المفكات عشوائيًا على اتصال مجهول"
+  },
+  {
+    "id": 48,
+    "en": "Identify system-specific components and assess healing",
+    "bad": "Infer a complete second-stage protocol from silent footage",
+    "ar": "حدد المكونات الخاصة بالنظام وقيّم الالتئام",
+    "badar": "استنتج بروتوكول المرحلة الثانية كاملًا من فيديو صامت"
+  },
+  {
+    "id": 49,
+    "en": "Verify attachment system and insertion path",
+    "bad": "Infer a universal overdenture protocol from one video",
+    "ar": "تحقق من نظام الاتاتشمنت ومسار الإدخال",
+    "badar": "استنتج بروتوكولًا عامًا من فيديو واحد"
+  },
+  {
+    "id": 50,
+    "en": "Use compatible insertion tools and assess measured resistance",
+    "bad": "Use tactile resistance alone instead of measured torque",
+    "ar": "استخدم أدوات إدخال متوافقة وقيّم المقاومة المقاسة",
+    "badar": "اعتمد على الإحساس بدل قياس العزم"
+  },
+  {
+    "id": 51,
+    "en": "Apply Bicon component instructions only to compatible systems",
+    "bad": "Generalize manufacturer-specific components to all systems",
+    "ar": "طبّق تعليمات مكونات Bicon على الأنظمة المتوافقة فقط",
+    "badar": "عمّم المكونات على جميع الأنظمة"
+  },
+  {
+    "id": 52,
+    "en": "Assess facial wall and restorative position before immediate placement",
+    "bad": "One successful case proves all sites suitable",
+    "ar": "قيّم الجدار الوجهي والموضع التركيبي قبل الزراعة الفورية",
+    "badar": "نجاح حالة واحدة يثبت صلاحية كل المواقع"
+  },
+  {
+    "id": 53,
+    "en": "Compare sinus alternatives using case-specific anatomy",
+    "bad": "Apply manufacturer case dimensions universally",
+    "ar": "قارن بدائل رفع الجيب وفق تشريح الحالة",
+    "badar": "عمّم أبعاد حالات الشركة على الجميع"
+  },
+  {
+    "id": 54,
+    "en": "Check component support and data integrity before transfer",
+    "bad": "Assume the workflow equals photogrammetry",
+    "ar": "تحقق من دعم المكونات وسلامة البيانات قبل النقل",
+    "badar": "افترض أن المسار يعادل الفوتوجرامتري"
+  },
+  {
+    "id": 55,
+    "en": "Check tissue readiness and transfer-component seating",
+    "bad": "Torque a component with an unexplained seating gap",
+    "ar": "تحقق من جاهزية الأنسجة وجلوس مكون النقل",
+    "badar": "شد مكونًا مع وجود فراغ جلوس غير مفسر"
+  },
+  {
+    "id": 56,
+    "en": "Plan the posterior crown and assess patient risk first",
+    "bad": "Select a fixture solely from the visible gap",
+    "ar": "خطط للكراون الخلفي وقيّم مخاطر المريض أولًا",
+    "badar": "اختر الزرعة من الفراغ الظاهر فقط"
+  },
+  {
+    "id": 57,
+    "en": "Distinguish cover screw from healing abutment and verify platform",
+    "bad": "Choose restorative components by fixture diameter alone",
+    "ar": "ميّز مسمار الغطاء عن أباتمنت الالتئام وتحقق من البلاتفورم",
+    "badar": "اختر المكونات حسب قطر الزرعة فقط"
+  },
+  {
+    "id": 58,
+    "en": "Record platform, impression level and scan body before capture",
+    "bad": "Scan with unidentified restorative components",
+    "ar": "سجل البلاتفورم ومستوى الطبعة والاسكان بودي قبل السكان",
+    "badar": "اعمل سكان بمكونات مجهولة"
+  },
+  {
+    "id": 59,
+    "en": "Assess native support and whether correct positioning is feasible",
+    "bad": "Use graft volume to compensate for incorrect implant position",
+    "ar": "قيّم دعم العظم وإمكانية الوضع الصحيح",
+    "badar": "عوّض الوضع الخاطئ بزيادة الجرافت"
+  },
+  {
+    "id": 60,
+    "en": "Assess posterior space and verify preparation alignment",
+    "bad": "Assume a short implant protocol is universal",
+    "ar": "قيّم المساحة الخلفية وتحقق من محور التحضير",
+    "badar": "افترض أن بروتوكول الزرعات القصيرة عام"
+  },
+  {
+    "id": 61,
+    "en": "Preserve transfer-component position during impression removal",
+    "bad": "Assume transfer posts are interchangeable",
+    "ar": "حافظ على وضع مكونات النقل أثناء نزع الطبعة",
+    "badar": "افترض أن مكونات النقل قابلة للتبديل"
+  },
+  {
+    "id": 62,
+    "en": "Verify template fit and system-specific stops",
+    "bad": "Assume a guide removes the need for anatomical assessment",
+    "ar": "تحقق من ملاءمة الدليل والستوب الخاص بالنظام",
+    "badar": "افترض أن الدليل يغني عن تقييم التشريح"
+  },
+  {
+    "id": 63,
+    "en": "Separate immediate placement from immediate loading",
+    "bad": "Immediate placement always requires immediate loading",
+    "ar": "افصل الزراعة الفورية عن التحميل الفوري",
+    "badar": "الزراعة الفورية تستلزم التحميل الفوري دائمًا"
+  },
+  {
+    "id": 64,
+    "en": "Coordinate systemic risk management with appropriate clinicians",
+    "bad": "Make medication changes without coordination",
+    "ar": "نسّق إدارة المخاطر الجهازية مع الأطباء المعنيين",
+    "badar": "غيّر الأدوية دون تنسيق"
+  },
+  {
+    "id": 65,
+    "en": "Stop when site or planned anatomy is uncertain",
+    "bad": "Proceed despite uncertainty about the site",
+    "ar": "توقف عند عدم التأكد من الموقع أو التشريح",
+    "badar": "استمر رغم عدم التأكد من الموقع"
+  },
+  {
+    "id": 66,
+    "en": "Distinguish placement timing from loading timing",
+    "bad": "Treat both timing decisions as identical",
+    "ar": "ميّز توقيت وضع الزرعة عن توقيت التحميل",
+    "badar": "اعتبر القرارين متطابقين"
+  },
+  {
+    "id": 67,
+    "en": "Verify interface, emergence profile and seating before torque",
+    "bad": "Use the screw to force a misfit",
+    "ar": "تحقق من الواجهة والكونتور والجلوس قبل العزم",
+    "badar": "استخدم المسمار لإجبار التركيبة على الجلوس"
+  },
+  {
+    "id": 68,
+    "en": "Evaluate alternatives and sinus pathology before augmentation",
+    "bad": "Choose augmentation without assessing sinus health",
+    "ar": "قيّم البدائل وأمراض الجيب قبل الزيادة",
+    "badar": "اختر الزيادة دون تقييم صحة الجيب"
+  },
+  {
+    "id": 69,
+    "en": "Compare fixed and removable options and distribution of support",
+    "bad": "Choose solely by the number of implants",
+    "ar": "قارن الخيارات الثابتة والمتحركة وتوزيع الدعم",
+    "badar": "اختر حسب عدد الزرعات فقط"
+  },
+  {
+    "id": 70,
+    "en": "Compare inflammation and bone change with baseline",
+    "bad": "Diagnose disease from one isolated finding",
+    "ar": "قارن الالتهاب وتغير العظم بخط الأساس",
+    "badar": "شخّص المرض من علامة منفردة"
+  }
+]

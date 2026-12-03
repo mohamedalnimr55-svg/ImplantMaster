@@ -60,6 +60,8 @@ jobs:
               assert len({str(x["id"]) for x in catalog}) == 70
               ET.fromstring(z.read("assets/implant-mark.svg"))
               assert "assets/index.html" in z.namelist()
+              bank=json.loads(z.read("assets/master_quiz_bank.json"))
+              assert len(bank)==70 and {x["id"] for x in bank}=={x["id"] for x in catalog}
               reviews=json.loads(z.read("assets/offline_reviews/manifest.json"))
               assert len(reviews)==58
               for row in reviews:
